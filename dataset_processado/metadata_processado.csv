@@ -1,0 +1,698 @@
+arquivo_processado,split,label,patientid,finding,view,sex,age,offset,RT_PCR_positive,path,md5
+treino/covid/p2_0000.png,treino,covid,2,Pneumonia/Viral/COVID-19,PA,M,65.0,0.0,Y,covid-chestxray-dataset/images/auntminnie-a-2020_01_28_23_51_6665_2020_01_28_Vietnam_coronavirus.jpeg,440c5369de9cc15fc949a978f31e5e38
+treino/covid/p2_0001.png,treino,covid,2,Pneumonia/Viral/COVID-19,PA,M,65.0,3.0,Y,covid-chestxray-dataset/images/auntminnie-b-2020_01_28_23_51_6665_2020_01_28_Vietnam_coronavirus.jpeg,d895f5b80fbee0fb7982e3ab3db91822
+treino/covid/p2_0002.png,treino,covid,2,Pneumonia/Viral/COVID-19,PA,M,65.0,5.0,Y,covid-chestxray-dataset/images/auntminnie-c-2020_01_28_23_51_6665_2020_01_28_Vietnam_coronavirus.jpeg,3b753a799b60313265425ac95377eb23
+treino/covid/p2_0003.png,treino,covid,2,Pneumonia/Viral/COVID-19,PA,M,65.0,6.0,Y,covid-chestxray-dataset/images/auntminnie-d-2020_01_28_23_51_6665_2020_01_28_Vietnam_coronavirus.jpeg,5aebbf133a62b4b594783118451c58a0
+treino/covid/p4_0004.png,treino,covid,4,Pneumonia/Viral/COVID-19,PA,F,52.0,0.0,Y,covid-chestxray-dataset/images/nejmc2001573_f1a.jpeg,7fbe06ec7b19f8ee24ebd9c20d5016dc
+treino/covid/p4_0005.png,treino,covid,4,Pneumonia/Viral/COVID-19,PA,F,52.0,5.0,Y,covid-chestxray-dataset/images/nejmc2001573_f1b.jpeg,032d1367cc59a472856bdf600c2ae55d
+treino/nao_covid/p5_0006.png,treino,nao_covid,5,Pneumonia,PA,,,,,covid-chestxray-dataset/images/ARDSSevere.png,256926a8d965bfab007e32f17906c380
+treino/covid/p6_0007.png,treino,covid,6,Pneumonia/Viral/COVID-19,PA,,,0.0,Y,covid-chestxray-dataset/images/lancet-case2a.jpg,49f2fe8dbe7873b935012785ec914e99
+treino/covid/p6_0008.png,treino,covid,6,Pneumonia/Viral/COVID-19,PA,,,4.0,Y,covid-chestxray-dataset/images/lancet-case2b.jpg,5533738f6d41e6a3dc5fe67e4738becf
+treino/nao_covid/p3_0009.png,treino,nao_covid,3,Pneumonia/Viral/SARS,AP,M,74.0,4.0,,covid-chestxray-dataset/images/SARS-10.1148rg.242035193-g04mr34g0-Fig8a-day0.jpeg,1c25e55c3c705d1c7ab9b621cc1536e4
+treino/nao_covid/p3_0010.png,treino,nao_covid,3,Pneumonia/Viral/SARS,AP,M,74.0,9.0,,covid-chestxray-dataset/images/SARS-10.1148rg.242035193-g04mr34g0-Fig8b-day5.jpeg,b5bc4a9506aff5c9581f19f19f9a48ed
+treino/nao_covid/p3_0011.png,treino,nao_covid,3,Pneumonia/Viral/SARS,AP,M,74.0,10.0,,covid-chestxray-dataset/images/SARS-10.1148rg.242035193-g04mr34g0-Fig8c-day10.jpeg,41672385342689d5a52b843fb6a2e8fa
+treino/nao_covid/p7_0012.png,treino,nao_covid,7,Pneumonia/Viral/SARS,PA,F,29.0,7.0,,covid-chestxray-dataset/images/SARS-10.1148rg.242035193-g04mr34g04a-Fig4a-day7.jpeg,fd830218c263d140b145a16da9ac24ef
+treino/nao_covid/p7_0013.png,treino,nao_covid,7,Pneumonia/Viral/SARS,PA,F,29.0,12.0,,covid-chestxray-dataset/images/SARS-10.1148rg.242035193-g04mr34g04b-Fig4b-day12.jpeg,d7851f58939f199f88105eaa528aa55e
+teste/nao_covid/p8_0014.png,teste,nao_covid,8,Pneumonia/Viral/SARS,PA,F,42.0,9.0,,covid-chestxray-dataset/images/SARS-10.1148rg.242035193-g04mr34g05x-Fig5-day9.jpeg,1ded181741066cd35f42d3e14a8eb202
+treino/nao_covid/p9_0015.png,treino,nao_covid,9,Pneumonia/Viral/SARS,AP,F,46.0,5.0,,covid-chestxray-dataset/images/SARS-10.1148rg.242035193-g04mr34g07a-Fig7a-day5.jpeg,2293ffd69187a67a245ed6827b961b19
+treino/nao_covid/p9_0016.png,treino,nao_covid,9,Pneumonia/Viral/SARS,AP,F,46.0,17.0,,covid-chestxray-dataset/images/SARS-10.1148rg.242035193-g04mr34g07b-Fig7b-day12.jpeg,c954d7806a3e37879d6709a5e773ff11
+treino/nao_covid/p10_0017.png,treino,nao_covid,10,Pneumonia/Viral/SARS,AP,F,73.0,19.0,,covid-chestxray-dataset/images/SARS-10.1148rg.242035193-g04mr34g09a-Fig9a-day17.jpeg,5ac5ed48600ab726d258e8d2194121d1
+treino/nao_covid/p10_0018.png,treino,nao_covid,10,Pneumonia/Viral/SARS,AP,F,73.0,27.0,,covid-chestxray-dataset/images/SARS-10.1148rg.242035193-g04mr34g09b-Fig9b-day19.jpeg,8f54907f79b097063269130bba41f027
+treino/nao_covid/p10_0019.png,treino,nao_covid,10,Pneumonia/Viral/SARS,AP,F,73.0,35.0,,covid-chestxray-dataset/images/SARS-10.1148rg.242035193-g04mr34g09c-Fig9c-day27.jpeg,7caeadc9520d863ce983988d89d084ba
+treino/covid/p11_0020.png,treino,covid,11,Pneumonia/Viral/COVID-19,PA,M,56.0,0.0,Y,covid-chestxray-dataset/images/1-s2.0-S0140673620303706-fx1_lrg.jpg,53f3b4c3c48cdd8010268340102406c5
+val/covid/p12_0021.png,val,covid,12,Pneumonia/Viral/COVID-19,PA,M,42.0,7.0,Y,covid-chestxray-dataset/images/nCoV-radiol.2020200269.fig1-day7.jpeg,076c1b05e3c1b4d5a6e737ce4f5b4cba
+treino/covid/p13_0022.png,treino,covid,13,Pneumonia/Viral/COVID-19,PA,M,35.0,4.0,Y,covid-chestxray-dataset/images/nejmoa2001191_f1-PA.jpeg,81ff13c310d71ec8f018550e3620f3c9
+treino/covid/p13_0023.png,treino,covid,13,Pneumonia/Viral/COVID-19,PA,M,35.0,7.0,Y,covid-chestxray-dataset/images/nejmoa2001191_f3-PA.jpeg,03a13af6a0352722a96813b0e1a5dc13
+treino/covid/p13_0024.png,treino,covid,13,Pneumonia/Viral/COVID-19,PA,M,35.0,9.0,Y,covid-chestxray-dataset/images/nejmoa2001191_f4.jpeg,80548e6664c1a3919830a7ce80343460
+treino/covid/p13_0025.png,treino,covid,13,Pneumonia/Viral/COVID-19,PA,M,35.0,10.0,Y,covid-chestxray-dataset/images/nejmoa2001191_f5-PA.jpeg,08bad68a4c8c1ffd10c1e116f4998383
+treino/covid/p14_0026.png,treino,covid,14,Pneumonia/Viral/COVID-19,PA,F,,0.0,Y,covid-chestxray-dataset/images/ryct.2020200034.fig2.jpeg,63801239b351f59b986d678fb2910080
+treino/covid/p15_0027.png,treino,covid,15,Pneumonia/Viral/COVID-19,PA,M,,0.0,Y,covid-chestxray-dataset/images/ryct.2020200034.fig5-day0.jpeg,a574b6506381577e0bf5028e1f8072c8
+treino/covid/p15_0028.png,treino,covid,15,Pneumonia/Viral/COVID-19,PA,M,,4.0,Y,covid-chestxray-dataset/images/ryct.2020200034.fig5-day4.jpeg,a0e9b8cb3ad3b3766ac6ebe5b64dc567
+treino/covid/p15_0029.png,treino,covid,15,Pneumonia/Viral/COVID-19,PA,M,,7.0,Y,covid-chestxray-dataset/images/ryct.2020200034.fig5-day7.jpeg,272ef37cfc653940bd38c1fce9892543
+val/covid/p16_0030.png,val,covid,16,Pneumonia/Viral/COVID-19,PA,F,59.0,5.0,Unclear,covid-chestxray-dataset/images/ryct.2020200028.fig1a.jpeg,02fa1a502f297152862e2373b481c882
+treino/covid/p17_0031.png,treino,covid,17,Pneumonia/Viral/COVID-19,AP,M,54.0,3.0,Y,covid-chestxray-dataset/images/jkms-35-e79-g001-l-a.jpg,5cc2f164af381080b6d0845713365455
+treino/covid/p17_0032.png,treino,covid,17,Pneumonia/Viral/COVID-19,AP,M,54.0,9.0,Y,covid-chestxray-dataset/images/jkms-35-e79-g001-l-b.jpg,61abe0eb16037b90984923eec8826dae
+treino/covid/p17_0033.png,treino,covid,17,Pneumonia/Viral/COVID-19,AP,M,54.0,15.0,Y,covid-chestxray-dataset/images/jkms-35-e79-g001-l-c.jpg,4346df9ee059884018d037aa007bf6af
+treino/covid/p18_0034.png,treino,covid,18,Pneumonia/Viral/COVID-19,PA,F,53.0,5.0,Unclear,covid-chestxray-dataset/images/radiol.2020200490.fig3.jpeg,bd4e01379f00cce14b1f9444be960407
+val/covid/p19_0035.png,val,covid,19,Pneumonia/Viral/COVID-19,AP,F,55.0,10.0,Y,covid-chestxray-dataset/images/1-s2.0-S0929664620300449-gr2_lrg-a.jpg,34fbb7d129437d023da9eb6762a64715
+val/covid/p19_0036.png,val,covid,19,Pneumonia/Viral/COVID-19,AP,F,55.0,13.0,Y,covid-chestxray-dataset/images/1-s2.0-S0929664620300449-gr2_lrg-b.jpg,f40466cf4204d37f243b29030b1a9d2c
+val/covid/p19_0037.png,val,covid,19,Pneumonia/Viral/COVID-19,AP,F,55.0,17.0,Y,covid-chestxray-dataset/images/1-s2.0-S0929664620300449-gr2_lrg-c.jpg,330b77728f2a1165550c41c6aa536faa
+val/covid/p19_0038.png,val,covid,19,Pneumonia/Viral/COVID-19,AP,F,55.0,25.0,Y,covid-chestxray-dataset/images/1-s2.0-S0929664620300449-gr2_lrg-d.jpg,64166dd935c36ecf2c7f1ab75fa73686
+treino/covid/p20_0039.png,treino,covid,20,Pneumonia/Viral/COVID-19,PA,M,,,Unclear,covid-chestxray-dataset/images/covid-19-pneumonia-15-PA.jpg,2e24ed6a5392dbed06cb1d8c076886ec
+treino/covid/p21_0040.png,treino,covid,21,Pneumonia/Viral/COVID-19,AP,F,50.0,7.0,Unclear,covid-chestxray-dataset/images/covid-19-pneumonia-2.jpg,db126f687316c454e826b535fd8f6230
+treino/covid/p22_0041.png,treino,covid,22,Pneumonia/Viral/COVID-19,PA,M,70.0,10.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-7-PA.jpg,3022379e5cb6067f93398ddfb87c7465
+treino/covid/p23_0042.png,treino,covid,23,Pneumonia/Viral/COVID-19,PA,F,70.0,,Unclear,covid-chestxray-dataset/images/covid-19-pneumonia-14-PA.png,c19d9e974852485db40a19d9a5cf2bf6
+treino/covid/p24_0043.png,treino,covid,24,Pneumonia/Viral/COVID-19,AP,M,75.0,,Unclear,covid-chestxray-dataset/images/covid-19-pneumonia-12.jpg,977e0a803c718a249663e7cc2933acd3
+treino/nao_covid/p25_0044.png,treino,nao_covid,25,Pneumonia,AP Supine,M,50.0,,,covid-chestxray-dataset/images/acute-respiratory-distress-syndrome-ards-1.jpg,79e1c3a3ab9d09de952c33f8c21f82f1
+treino/nao_covid/p26_0045.png,treino,nao_covid,26,Pneumonia,AP,M,65.0,,,covid-chestxray-dataset/images/acute-respiratory-distress-syndrome-ards.jpg,f4ef3bb0be3431c6f1c72321bfd22745
+treino/nao_covid/p27_0046.png,treino,nao_covid,27,Pneumonia,AP Supine,M,35.0,2.0,,covid-chestxray-dataset/images/ards-secondary-to-tiger-snake-bite.png,22e91f48e9e74eee07ebc27fdf091c05
+treino/nao_covid/p28_0047.png,treino,nao_covid,28,Pneumonia/Fungal/Pneumocystis,PA,M,40.0,,,covid-chestxray-dataset/images/pneumocystis-pneumonia-2-PA.png,1aca1f26fcf82510067953c229de2a18
+val/nao_covid/p29_0048.png,val,nao_covid,29,Pneumonia/Bacterial/Streptococcus,AP Supine,,65.0,5.0,,covid-chestxray-dataset/images/streptococcus-pneumoniae-pneumonia-1.jpg,be757e670a11acbfccae1984da16768e
+treino/nao_covid/p30_0049.png,treino,nao_covid,30,Pneumonia/Bacterial/Streptococcus,AP,F,30.0,,,covid-chestxray-dataset/images/pneumonia-7.jpg,d61eb8b3bfd3fab9fcdb25d05128a7b2
+treino/nao_covid/p31_0050.png,treino,nao_covid,31,Pneumonia/Bacterial/Streptococcus,AP,F,25.0,0.0,,covid-chestxray-dataset/images/streptococcus-pneumoniae-pneumonia-temporal-evolution-1-day0.jpg,6b362e3c313612234e911ae28aa1ccc4
+treino/nao_covid/p31_0051.png,treino,nao_covid,31,Pneumonia/Bacterial/Streptococcus,AP,F,25.0,1.0,,covid-chestxray-dataset/images/streptococcus-pneumoniae-pneumonia-temporal-evolution-1-day1.jpg,13e33429a788fa4905e1acb4a84ecc4d
+treino/nao_covid/p31_0052.png,treino,nao_covid,31,Pneumonia/Bacterial/Streptococcus,PA,F,25.0,2.0,,covid-chestxray-dataset/images/streptococcus-pneumoniae-pneumonia-temporal-evolution-1-day2.jpg,df5b070cbd4ceb94366b4e5e7ee3fb68
+treino/nao_covid/p31_0053.png,treino,nao_covid,31,Pneumonia/Bacterial/Streptococcus,AP,F,25.0,3.0,,covid-chestxray-dataset/images/streptococcus-pneumoniae-pneumonia-temporal-evolution-1-day3.jpg,a54445f00d2cdec9ca146bc0df847f68
+treino/covid/p32_0054.png,treino,covid,32,Pneumonia/Viral/COVID-19,AP,M,43.0,7.0,Y,covid-chestxray-dataset/images/39EE8E69-5801-48DE-B6E3-BE7D1BCF3092.jpeg,addd7aa586c9cd777da344aca99c6c5e
+treino/covid/p33_0055.png,treino,covid,33,Pneumonia/Viral/COVID-19,PA,M,62.0,3.0,Y,covid-chestxray-dataset/images/7C69C012-7479-493F-8722-ABC29C60A2DD.jpeg,6b072fd74a87550cb321e23180d74f33
+val/covid/p34_0056.png,val,covid,34,Pneumonia/Viral/COVID-19,AP,M,45.0,,Y,covid-chestxray-dataset/images/2C10A413-AABE-4807-8CCE-6A2025594067.jpeg,58d3265236d894e51cc11058525ae7c6
+treino/covid/p35_0057.png,treino,covid,35,Pneumonia/Viral/COVID-19,AP,M,43.0,,Y,covid-chestxray-dataset/images/E1724330-1866-4581-8CD8-CEC9B8AFEDDE.jpeg,c5a8da11c03a8b41df2ffa6de945d7cd
+treino/covid/p36_0058.png,treino,covid,36,Pneumonia/Viral/COVID-19,PA,M,67.0,7.0,Y,covid-chestxray-dataset/images/8FDE8DBA-CFBD-4B4C-B1A4-6F36A93B7E87.jpeg,c194628731c00060162f545a8ba0b93f
+treino/covid/p36_0059.png,treino,covid,36,Pneumonia/Viral/COVID-19,PA,M,67.0,13.0,Y,covid-chestxray-dataset/images/9C34AF49-E589-44D5-92D3-168B3B04E4A6.jpeg,2d21537769b85881fa0cc31e522dce25
+treino/covid/p37_0060.png,treino,covid,37,Pneumonia/Viral/COVID-19,AP Supine,M,58.0,5.0,Unclear,covid-chestxray-dataset/images/F2DE909F-E19C-4900-92F5-8F435B031AC6.jpeg,3dce464bfb812b36b2f6182e3bc20eab
+treino/covid/p37_0061.png,treino,covid,37,Pneumonia/Viral/COVID-19,AP,M,58.0,7.0,Unclear,covid-chestxray-dataset/images/31BA3780-2323-493F-8AED-62081B9C383B.jpeg,a8ef56d313605f221f4577ed40802ef4
+treino/nao_covid/p38_0062.png,treino,nao_covid,38,No Finding,PA,F,61.0,0.0,Unclear,covid-chestxray-dataset/images/F051E018-DAD1-4506-AD43-BE4CA29E960B.jpeg,5d76db1304fda5e645173d86e863e2e7
+val/covid/p39_0063.png,val,covid,39,Pneumonia/Viral/COVID-19,PA,M,50.0,2.0,Unclear,covid-chestxray-dataset/images/1312A392-67A3-4EBF-9319-810CF6DA5EF6.jpeg,f79d7d76ec71ff1f215b5f349203ece8
+treino/covid/p40_0064.png,treino,covid,40,Pneumonia/Viral/COVID-19,PA,F,46.0,10.0,Unclear,covid-chestxray-dataset/images/23E99E2E-447C-46E5-8EB2-D35D12473C39.png,076a912a9c5fcfcdad095542e15d7ef8
+treino/covid/p41_0065.png,treino,covid,41,Pneumonia/Viral/COVID-19,PA,M,71.0,,Y,covid-chestxray-dataset/images/7AF6C1AF-D249-4BD2-8C26-449304105D03.jpeg,96bcb9da8b3a3d23cd16bf6b16cf037d
+treino/covid/p42_0066.png,treino,covid,42,Pneumonia/Viral/COVID-19,PA,F,69.0,7.0,Y,covid-chestxray-dataset/images/1B734A89-A1BF-49A8-A1D3-66FAFA4FAC5D.jpeg,14f25b8992bb571ffcbf3aaf6d811080
+treino/covid/p43_0067.png,treino,covid,43,Pneumonia/Viral/COVID-19,PA,M,27.0,,Y,covid-chestxray-dataset/images/CD50BA96-6982-4C80-AE7B-5F67ACDBFA56.jpeg,2a5d743983fa74336751229ec1d2169c
+treino/covid/p44_0068.png,treino,covid,44,Pneumonia/Viral/COVID-19,AP Supine,F,78.0,,Y,covid-chestxray-dataset/images/85E52EB3-56E9-4D67-82DA-DEA247C82886.jpeg,44441a675186ae7fa3b390c758c06ec1
+treino/covid/p45_0069.png,treino,covid,45,Pneumonia/Viral/COVID-19,PA,F,71.0,,Y,covid-chestxray-dataset/images/6CB4EFC6-68FA-4CD5-940C-BEFA8DAFE9A7.jpeg,2a6a7422c93885268f5bceb3616ac532
+treino/covid/p46_0070.png,treino,covid,46,Pneumonia/Viral/COVID-19,PA,F,55.0,5.0,Y,covid-chestxray-dataset/images/01E392EE-69F9-4E33-BFCE-E5C968654078.jpeg,513611a2f6c0818ad3b8f26a4c159255
+teste/covid/p47_0071.png,teste,covid,47,Pneumonia/Viral/COVID-19,AP,F,58.0,,Y,covid-chestxray-dataset/images/F63AB6CE-1968-4154-A70F-913AF154F53D.jpeg,3be271f6ba560efef1d81a4b47fe0acd
+treino/covid/p48_0072.png,treino,covid,48,Pneumonia/Viral/COVID-19,PA,M,68.0,7.0,Y,covid-chestxray-dataset/images/2C26F453-AF3B-4517-BB9E-802CF2179543.jpeg,0fbf5db4864d5e82d73402d8c4591814
+val/covid/p49_0073.png,val,covid,49,Pneumonia/Viral/COVID-19,PA,M,64.0,3.0,Y,covid-chestxray-dataset/images/93FE0BB1-022D-4F24-9727-987A07975FFB.jpeg,546b8f9087a583b5b7e22ae29cca43fe
+treino/covid/p50_0074.png,treino,covid,50,Pneumonia/Viral/COVID-19,AP Supine,M,63.0,5.0,Y,covid-chestxray-dataset/images/B59DD164-51D5-40DF-A926-6A42DD52EBE8.jpeg,197c5cb65d389592602bb4f57f260a14
+val/covid/p51_0075.png,val,covid,51,Pneumonia/Viral/COVID-19,PA,M,47.0,3.0,Y,covid-chestxray-dataset/images/F4341CE7-73C9-45C6-99C8-8567A5484B63.jpeg,c28ea8be11a98862e7ec202698d6f2b3
+val/covid/p51_0076.png,val,covid,51,Pneumonia/Viral/COVID-19,PA,M,47.0,9.0,Y,covid-chestxray-dataset/images/E63574A7-4188-4C8D-8D17-9D67A18A1AFA.jpeg,9811cb578f6eb49f0227cb983849a19d
+treino/covid/p52_0077.png,treino,covid,52,Pneumonia/Viral/COVID-19,AP,F,72.0,3.0,Y,covid-chestxray-dataset/images/5CBC2E94-D358-401E-8928-965CCD965C5C.jpeg,5f10502755163afe63e0c3f0ce5b2565
+treino/covid/p53_0078.png,treino,covid,53,Pneumonia/Viral/COVID-19,AP Supine,M,53.0,,Y,covid-chestxray-dataset/images/446B2CB6-B572-40AB-B01F-1910CA07086A.jpeg,390dd6bb77612d8b9abfe5787d4c8e6b
+treino/covid/p54_0079.png,treino,covid,54,Pneumonia/Viral/COVID-19,PA,M,73.0,10.0,Y,covid-chestxray-dataset/images/80446565-E090-4187-A031-9D3CEAA586C8.jpeg,426fc22ee2f328219b6f7b70eb44ca93
+teste/covid/p55_0080.png,teste,covid,55,Pneumonia/Viral/COVID-19,AP,M,87.0,10.0,Y,covid-chestxray-dataset/images/7E335538-2F86-424E-A0AB-6397783A38D0.jpeg,a18729d7ab4e43bee7158173169763b1
+treino/covid/p56_0081.png,treino,covid,56,Pneumonia/Viral/COVID-19,AP Supine,F,82.0,9.0,Y,covid-chestxray-dataset/images/D7AF463C-2369-492D-908D-BE1911CCD74C.jpeg,977c6443c6c25f2a14f1d0739de95312
+treino/covid/p57_0082.png,treino,covid,57,Pneumonia/Viral/COVID-19,PA,F,67.0,12.0,Y,covid-chestxray-dataset/images/all14238-fig-0001-m-b.jpg,815136ea8258bf4a9c8ea0a223611b2a
+treino/covid/p57_0083.png,treino,covid,57,Pneumonia/Viral/COVID-19,PA,F,67.0,22.0,Y,covid-chestxray-dataset/images/all14238-fig-0001-m-c.jpg,0fa81e84b42ac8a3639aef8e6030b2dd
+treino/covid/p58_0084.png,treino,covid,58,Pneumonia/Viral/COVID-19,AP Supine,M,36.0,6.0,Y,covid-chestxray-dataset/images/all14238-fig-0002-m-d.jpg,4325333e4c5f308770553c7b1caec321
+treino/covid/p58_0085.png,treino,covid,58,Pneumonia/Viral/COVID-19,AP Supine,M,36.0,7.0,Y,covid-chestxray-dataset/images/all14238-fig-0002-m-e.jpg,a5f14396bf5f8bd0eb46c089e051e702
+treino/covid/p58_0086.png,treino,covid,58,Pneumonia/Viral/COVID-19,AP Supine,M,36.0,14.0,Y,covid-chestxray-dataset/images/all14238-fig-0002-m-f.jpg,d48c214d6ef1f1401e3905575ecaa5d6
+val/covid/p59_0087.png,val,covid,59,Pneumonia/Viral/COVID-19,PA,F,46.0,5.0,Y,covid-chestxray-dataset/images/1-s2.0-S1684118220300608-main.pdf-001.jpg,7ffb17b3c72a55c3f51a057034497262
+val/covid/p59_0088.png,val,covid,59,Pneumonia/Viral/COVID-19,PA,F,46.0,19.0,Y,covid-chestxray-dataset/images/1-s2.0-S1684118220300608-main.pdf-002.jpg,b32b89283ba09e913fee09dfd9f31801
+treino/covid/p60_0089.png,treino,covid,60,Pneumonia/Viral/COVID-19,PA,F,71.0,,Y,covid-chestxray-dataset/images/ciaa199.pdf-001-a.png,6a5562f4e7bbcfb6bdb3615c04812aaa
+treino/covid/p61_0090.png,treino,covid,61,Pneumonia/Viral/COVID-19,PA,M,38.0,,Y,covid-chestxray-dataset/images/ciaa199.pdf-001-b.png,02f8590f217de606576e3ed49cd6fa18
+treino/covid/p63_0091.png,treino,covid,63,Pneumonia/Viral/COVID-19,AP,,,,Y,covid-chestxray-dataset/images/kjr-21-e24-g001-l-a.jpg,c11ddba3946eeb3d7233d1a69972164f
+teste/covid/p64_0092.png,teste,covid,64,Pneumonia/Viral/COVID-19,AP,,,,Y,covid-chestxray-dataset/images/kjr-21-e24-g002-l-a.jpg,6b31d1761721e6383ec60060853488d9
+treino/covid/p65_0093.png,treino,covid,65,Pneumonia/Viral/COVID-19,AP,,,,Y,covid-chestxray-dataset/images/kjr-21-e24-g003-l-a.jpg,444e895a456f13a95a289fa19b6fc7b6
+teste/covid/p67_0094.png,teste,covid,67,Pneumonia/Viral/COVID-19,PA,,,20.0,Y,covid-chestxray-dataset/images/1-s2.0-S1684118220300682-main.pdf-002-a1.png,57a17584000b002685a036ede29475c4
+teste/covid/p67_0095.png,teste,covid,67,Pneumonia/Viral/COVID-19,PA,,,25.0,Y,covid-chestxray-dataset/images/1-s2.0-S1684118220300682-main.pdf-002-a2.png,5dd2e0146e4dd5a95507cd26c1f052c4
+val/covid/p68_0096.png,val,covid,68,Pneumonia/Viral/COVID-19,PA,,,15.0,Y,covid-chestxray-dataset/images/1-s2.0-S1684118220300682-main.pdf-003-b1.png,2cd1e8eac9438b1bb5091095acbd741f
+val/covid/p68_0097.png,val,covid,68,Pneumonia/Viral/COVID-19,PA,,,19.0,Y,covid-chestxray-dataset/images/1-s2.0-S1684118220300682-main.pdf-003-b2.png,dd158878edf091aaeda3f412fc3125a8
+treino/covid/p69_0098.png,treino,covid,69,Pneumonia/Viral/COVID-19,PA,F,25.0,7.0,Y,covid-chestxray-dataset/images/gr1_lrg-a.jpg,73fae7d51ef9ceec03acd52ce9434847
+treino/covid/p69_0099.png,treino,covid,69,Pneumonia/Viral/COVID-19,PA,F,25.0,11.0,Y,covid-chestxray-dataset/images/gr1_lrg-b.jpg,a5b3bb15ad42ef9c4ec9beab794ed6dc
+treino/covid/p70_0100.png,treino,covid,70,Pneumonia/Viral/COVID-19,AP,M,65.0,5.0,Y,covid-chestxray-dataset/images/7D2CF6CE-F529-4470-8356-D33FFAF98600.jpeg,2a4180028bfb4117be14228c40ca773c
+treino/covid/p70_0101.png,treino,covid,70,Pneumonia/Viral/COVID-19,PA,M,65.0,6.0,Y,covid-chestxray-dataset/images/FE9F9A5D-2830-46F9-851B-1FF4534959BE.jpeg,8684e5454313340c0eb1e6050d5cd8a7
+treino/covid/p71_0102.png,treino,covid,71,Pneumonia/Viral/COVID-19,AP Supine,M,61.0,0.0,Unclear,covid-chestxray-dataset/images/171CB377-62FF-4B76-906C-F3787A01CB2E.jpeg,34fa4b9faeafe2f1eb87687260c0ea5f
+treino/covid/p71_0103.png,treino,covid,71,Pneumonia/Viral/COVID-19,AP Supine,M,61.0,3.0,Unclear,covid-chestxray-dataset/images/5931B64A-7B97-485D-BE60-3F1EA76BC4F0.jpeg,f11df88d5c313635cd584fa0f526a0c2
+treino/covid/p71_0104.png,treino,covid,71,Pneumonia/Viral/COVID-19,AP Supine,M,61.0,10.0,Unclear,covid-chestxray-dataset/images/C6EA0BE5-B01E-4113-B194-18D956675E25.jpeg,9e001313fcb9cdd1d8a9b266889e95ee
+teste/covid/p72_0105.png,teste,covid,72,Pneumonia/Viral/COVID-19,AP Supine,M,60.0,4.0,Y,covid-chestxray-dataset/images/7EF28E12-F628-4BEC-A8C5-E6277C2E4F60.png,35a84affe3f901121bc7210c5c265fd7
+treino/covid/p73_0106.png,treino,covid,73,Pneumonia/Viral/COVID-19,PA,F,,5.0,Y,covid-chestxray-dataset/images/41591_2020_819_Fig1_HTML.webp-day5.png,03c5bb77f8621caf08deb4bb2ad70057
+treino/covid/p73_0107.png,treino,covid,73,Pneumonia/Viral/COVID-19,PA,F,,10.0,Y,covid-chestxray-dataset/images/41591_2020_819_Fig1_HTML.webp-day10.png,98df028ab2820414fac8b39579e42c16
+treino/covid/p74_0108.png,treino,covid,74,Pneumonia/Viral/COVID-19,AP,M,50.0,,Unclear,covid-chestxray-dataset/images/5e6dd879fde9502400e58b2f.jpeg,b9f0a30a9a1667864ba3501ac408bcb4
+treino/covid/p75_0109.png,treino,covid,75,Pneumonia/Viral/COVID-19,AP,F,75.0,,Unclear,covid-chestxray-dataset/images/covid-19-pneumonia-19.jpg,78edf545bec18ae70a461c61e71db050
+treino/covid/p76_0110.png,treino,covid,76,Pneumonia/Viral/COVID-19,PA,F,40.0,3.0,Y,covid-chestxray-dataset/images/kjr-21-e25-g001-l-a.jpg,3a39914f320dbc7f1ba745c56ca09370
+treino/covid/p77_0111.png,treino,covid,77,Pneumonia/Viral/COVID-19,PA,F,65.0,5.0,Y,covid-chestxray-dataset/images/03BF7561-A9BA-4C3C-B8A0-D3E585F73F3C.jpeg,ea5eae6ff0651365200640f96c0221e7
+val/covid/p78_0112.png,val,covid,78,Pneumonia/Viral/COVID-19,PA,M,,5.0,Y,covid-chestxray-dataset/images/353889E0-A1E8-4F9E-A0B8-F24F36BCFBFB.jpeg,5e588aa418c6f6de7d94c2a7c9f2054c
+val/covid/p79_0113.png,val,covid,79,Pneumonia/Viral/COVID-19,AP,M,33.0,10.0,,covid-chestxray-dataset/images/figure1-5e73d7ae897e27ff066a30cb-98.jpeg,43352a9d2f8c6551127c97da3c000964
+treino/covid/p80_0114.png,treino,covid,80,Pneumonia/Viral/COVID-19,PA,M,84.0,2.0,Unclear,covid-chestxray-dataset/images/figure1-5e75d0940b71e1b702629659-98-right.jpeg,098812cdad9a18c273d532083aeed498
+treino/covid/p81_0115.png,treino,covid,81,Pneumonia/Viral/COVID-19,PA,M,44.0,7.0,Unclear,covid-chestxray-dataset/images/figure1-5e71be566aa8714a04de3386-98-left.jpeg,fbbffc92e71be9179590dc8cec884dad
+teste/covid/p82_0116.png,teste,covid,82,Pneumonia/Viral/COVID-19,AP Supine,F,52.0,4.0,Y,covid-chestxray-dataset/images/1F6343EE-AFEC-4B7D-97F5-62797EE18767.jpeg,ad147d76923d917d58fe3874930a173d
+treino/covid/p83_0117.png,treino,covid,83,Pneumonia/Viral/COVID-19,AP Supine,M,40.0,10.0,Y,covid-chestxray-dataset/images/5A78BCA9-5B7A-440D-8A4E-AE7710EA6EAD.jpeg,f9617ed9e34bed4e2d01afacd5f1f144
+treino/covid/p84_0118.png,treino,covid,84,Pneumonia/Viral/COVID-19,AP Supine,M,60.0,,Unclear,covid-chestxray-dataset/images/2B8649B2-00C4-4233-85D5-1CE240CF233B.jpeg,9876493c64b368b31c55b3cbbd29c56d
+treino/covid/p85_0119.png,treino,covid,85,Pneumonia/Viral/COVID-19,PA,M,30.0,5.0,Unclear,covid-chestxray-dataset/images/2966893D-5DDF-4B68-9E2B-4979D5956C8E.jpeg,65825f476d4a682470a0ca4c5347620d
+treino/covid/p86_0120.png,treino,covid,86,Pneumonia/Viral/COVID-19,AP Supine,M,60.0,5.0,Unclear,covid-chestxray-dataset/images/B2D20576-00B7-4519-A415-72DE29C90C34.jpeg,f3872fec490560fafae81df938944563
+treino/covid/p86_0121.png,treino,covid,86,Pneumonia/Viral/COVID-19,PA,M,60.0,15.0,Unclear,covid-chestxray-dataset/images/6C94A287-C059-46A0-8600-AFB95F4727B7.jpeg,0bb78e9280db863f420e12be0120861d
+val/nao_covid/p87_0122.png,val,nao_covid,87,Pneumonia/Bacterial/Streptococcus,PA,F,40.0,0.0,,covid-chestxray-dataset/images/pneumococcal-pneumonia-day0.jpg,d41455f0c4ca4d46138530cb8d3350dd
+val/nao_covid/p87_0123.png,val,nao_covid,87,Pneumonia/Bacterial/Streptococcus,PA,F,40.0,7.0,,covid-chestxray-dataset/images/pneumococcal-pneumonia-day7.jpg,b4dc1051e076850c9e84351b4e740356
+val/nao_covid/p87_0124.png,val,nao_covid,87,Pneumonia/Bacterial/Streptococcus,PA,F,40.0,35.0,,covid-chestxray-dataset/images/pneumococcal-pneumonia-day35.jpg,849b045636799726bb4ef837917170e1
+treino/nao_covid/p88_0125.png,treino,nao_covid,88,Pneumonia/Bacterial/Streptococcus,PA,M,45.0,0.0,,covid-chestxray-dataset/images/parapneumonic-effusion-1-PA.png,77a3cfd29aa603bd6951da2a8d71fe3c
+teste/nao_covid/p89_0126.png,teste,nao_covid,89,Pneumonia/Bacterial/Streptococcus,PA,M,75.0,0.0,,covid-chestxray-dataset/images/right-upper-lobe-pneumonia-9-PA.jpg,35bd7ee9a848b374ce72e54d0082bc6f
+treino/nao_covid/p90_0127.png,treino,nao_covid,90,Pneumonia/Bacterial/Chlamydophila,PA,M,50.0,0.0,,covid-chestxray-dataset/images/chlamydia-pneumonia-PA.png,17a85151d5ae70a9cd5ca063133773ba
+treino/nao_covid/p91_0128.png,treino,nao_covid,91,Pneumonia/Bacterial/E.Coli,AP Supine,F,80.0,0.0,,covid-chestxray-dataset/images/aspiration-pneumonia-5-day0.jpg,b5dc5a8461ab4c95e44a4bbe8330b69e
+treino/nao_covid/p91_0129.png,treino,nao_covid,91,Pneumonia/Bacterial/E.Coli,AP Supine,F,80.0,3.0,,covid-chestxray-dataset/images/aspiration-pneumonia-5-day3.jpg,74f937666d23f7955dcc0887874e101f
+treino/nao_covid/p91_0130.png,treino,nao_covid,91,Pneumonia/Bacterial/E.Coli,AP Supine,F,80.0,10.0,,covid-chestxray-dataset/images/aspiration-pneumonia-5-day10.jpg,1e673a32dd338469de480742c9c05b27
+treino/nao_covid/p91_0131.png,treino,nao_covid,91,Pneumonia/Bacterial/E.Coli,AP Supine,F,80.0,27.0,,covid-chestxray-dataset/images/aspiration-pneumonia-5-day27.jpg,ba7afb8c2d3e1179bfebf2f8063aa7d1
+treino/nao_covid/p92_0132.png,treino,nao_covid,92,Pneumonia/Bacterial/Streptococcus,PA,M,60.0,0.0,,covid-chestxray-dataset/images/cavitating-pneumonia-4-day0-PA.jpg,a217eda464a203290f276dc08f0c3e77
+treino/nao_covid/p92_0133.png,treino,nao_covid,92,Pneumonia/Bacterial/Streptococcus,PA,M,60.0,28.0,,covid-chestxray-dataset/images/cavitating-pneumonia-4-day28-PA.png,73b4d6025674256cd4be8b043a30113d
+treino/covid/p93_0134.png,treino,covid,93,Pneumonia/Viral/COVID-19,PA,M,55.0,5.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-30-PA.jpg,7404cbfed72f2eac58c2a28b37bcafa7
+treino/covid/p94_0135.png,treino,covid,94,Pneumonia/Viral/COVID-19,PA,F,31.0,0.0,Unclear,covid-chestxray-dataset/images/6b44464d-73a7-4cf3-bbb6-ffe7168300e3.annot.original.jpeg,89646d373a4853fc5552fe75e4980ffb
+val/covid/p95_0136.png,val,covid,95,Pneumonia/Viral/COVID-19,PA,F,70.0,0.0,Y,covid-chestxray-dataset/images/58cb9263f16e94305c730685358e4e_jumbo.jpeg,b9a7d64da2dd8ecab9c403532f31968d
+val/covid/p95_0137.png,val,covid,95,Pneumonia/Viral/COVID-19,PA,F,70.0,3.0,Y,covid-chestxray-dataset/images/9fdd3c3032296fd04d2cad5d9070d4_jumbo.jpeg,e652ca7cce71a0a8d2cdd1ce6631d72c
+treino/covid/p96_0138.png,treino,covid,96,Pneumonia/Viral/COVID-19,PA,M,60.0,0.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-rapidly-progressive-admission.jpg,d07798fff1748d7bdd65a54007cabc61
+treino/covid/p96_0139.png,treino,covid,96,Pneumonia/Viral/COVID-19,PA,M,60.0,1.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-rapidly-progressive-12-hours.jpg,ecb6ce50028340c0e2ae06687d5c76da
+treino/covid/p96_0140.png,treino,covid,96,Pneumonia/Viral/COVID-19,PA,M,60.0,3.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-rapidly-progressive-3-days.jpg,7c9954746d21526fda5dc26f4cd54d46
+treino/covid/p97_0141.png,treino,covid,97,Pneumonia/Viral/COVID-19,PA,F,70.0,0.0,Unclear,covid-chestxray-dataset/images/covid-19-rapidly-progressive-acute-respiratory-distress-syndrome-ards-admission.jpg,5a3c0d7cc844b27622d9f2e5f2e88a49
+treino/covid/p97_0142.png,treino,covid,97,Pneumonia/Viral/COVID-19,PA,F,70.0,1.0,Unclear,covid-chestxray-dataset/images/covid-19-rapidly-progressive-acute-respiratory-distress-syndrome-ards-day-1.jpg,84c87a32a29d45846b0ea29dc7328094
+treino/covid/p97_0143.png,treino,covid,97,Pneumonia/Viral/COVID-19,PA,F,70.0,2.0,Unclear,covid-chestxray-dataset/images/covid-19-rapidly-progressive-acute-respiratory-distress-syndrome-ards-day-2.jpg,88763968dc5da7c019a98c305f949b2a
+treino/covid/p97_0144.png,treino,covid,97,Pneumonia/Viral/COVID-19,PA,F,70.0,3.0,Unclear,covid-chestxray-dataset/images/covid-19-rapidly-progressive-acute-respiratory-distress-syndrome-ards-day-3.jpg,cbe6a450d0c5985374889a3397b70509
+val/covid/p98_0145.png,val,covid,98,Pneumonia/Viral/COVID-19,PA,M,75.0,,Y,covid-chestxray-dataset/images/covid-19-infection-exclusive-gastrointestinal-symptoms-pa.png,96de155c1218975702c29eebcce668a4
+treino/covid/p99_0146.png,treino,covid,99,Pneumonia/Viral/COVID-19,PA,M,55.0,0.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-28.png,ca5c558f7295875e6a908f17350c1d11
+treino/nao_covid/p100_0147.png,treino,nao_covid,100,Pneumonia/Bacterial/Klebsiella,PA,F,62.0,,,covid-chestxray-dataset/images/klebsiella-pneumonia-1.jpg,090c6d749381ea8dd548a05adaaffbee
+treino/nao_covid/p101_0148.png,treino,nao_covid,101,Pneumonia/Fungal/Pneumocystis,PA,F,40.0,,,covid-chestxray-dataset/images/pneumocystis-jirovecii-pneumonia-3-1.jpg,2cba06c2fbf80f9ac5f2340928f8ed62
+treino/nao_covid/p101_0149.png,treino,nao_covid,101,Pneumonia/Fungal/Pneumocystis,PA,F,40.0,,,covid-chestxray-dataset/images/pneumocystis-jirovecii-pneumonia-3-2.jpg,6a5f723e3623419f9459d279d40115c5
+treino/nao_covid/p101_0150.png,treino,nao_covid,101,Pneumonia/Fungal/Pneumocystis,PA,F,40.0,,,covid-chestxray-dataset/images/pneumocystis-jirovecii-pneumonia-3-3.jpg,c8782c744320d146bcf695f6063f689d
+treino/nao_covid/p102_0151.png,treino,nao_covid,102,Pneumonia/Fungal/Pneumocystis,PA,,,,,covid-chestxray-dataset/images/pneumocystis-pneumonia-1.jpg,2600bc22493b7f67d6a08fbe69209c21
+val/nao_covid/p103_0152.png,val,nao_covid,103,Pneumonia/Fungal/Pneumocystis,PA,,,,,covid-chestxray-dataset/images/X-ray_of_cyst_in_pneumocystis_pneumonia_1.jpg,0995ce234c781b8381d7d46c5c81dda6
+teste/nao_covid/p104_0153.png,teste,nao_covid,104,Pneumonia/Fungal/Pneumocystis,PA,,,,,covid-chestxray-dataset/images/pneumocystis-pneumonia-8.jpg,955d4af5a304e312a5cf8e24f3867b15
+treino/nao_covid/p105_0154.png,treino,nao_covid,105,Pneumonia/Fungal/Pneumocystis,PA,M,,,,covid-chestxray-dataset/images/pneumocystis-carinii-pneumonia-1-PA.jpg,05bb06d73cea29ed5718c6358bd8ff7e
+treino/nao_covid/p106_0155.png,treino,nao_covid,106,Pneumonia/Fungal/Pneumocystis,PA,M,50.0,,,covid-chestxray-dataset/images/pneumocystis-pneumonia-12.png,bbe619d6bfae112c1e141531103d507f
+teste/nao_covid/p107_0156.png,teste,nao_covid,107,Pneumonia/Fungal/Pneumocystis,PA,M,25.0,,,covid-chestxray-dataset/images/pneumocystis-jiroveci-pneumonia-2.png,d1af286cb9c5d8618cda74a7c8b4156a
+treino/nao_covid/p108_0157.png,treino,nao_covid,108,Pneumonia/Fungal/Pneumocystis,PA,M,50.0,,,covid-chestxray-dataset/images/pneumocystis-jirovecii-pneumonia-2.jpg,9f66dd6012b4c1ce2c6c5447b25ac03b
+treino/nao_covid/p109_0158.png,treino,nao_covid,109,Pneumonia/Fungal/Pneumocystis,PA,M,70.0,,,covid-chestxray-dataset/images/pneumocystis-jiroveci-pneumonia-4-PA.png,89dbae086862aee2738bfa8432c94bab
+treino/nao_covid/p110_0159.png,treino,nao_covid,110,Pneumonia/Bacterial/Legionella,PA,M,60.0,,,covid-chestxray-dataset/images/legionella-pneumonia-1.png,2ef59f9df8d240836a25d32019c4f61b
+val/nao_covid/p111_0160.png,val,nao_covid,111,Pneumonia/Bacterial/Legionella,PA,M,45.0,,,covid-chestxray-dataset/images/legionella-pneumonia-2.jpg,63cca0dd3601ddba02403be57cf0ce41
+teste/covid/p112_0161.png,teste,covid,112,Pneumonia/Viral/COVID-19,PA,,,0.0,Unclear,covid-chestxray-dataset/images/1.CXRCTThoraximagesofCOVID-19fromSingapore.pdf-000-fig1a.png,5fe2d5bfedb7163c4e87eb646adcbcd0
+teste/covid/p112_0162.png,teste,covid,112,Pneumonia/Viral/COVID-19,PA,,,7.0,Unclear,covid-chestxray-dataset/images/1.CXRCTThoraximagesofCOVID-19fromSingapore.pdf-000-fig1b.png,5e2ade1bb9416684cf5344266933f271
+treino/covid/p113_0163.png,treino,covid,113,Pneumonia/Viral/COVID-19,PA,,,0.0,Unclear,covid-chestxray-dataset/images/1.CXRCTThoraximagesofCOVID-19fromSingapore.pdf-001-fig2a.png,7ff1f9e936aa22cec13c16ba33d3c06f
+treino/covid/p113_0164.png,treino,covid,113,Pneumonia/Viral/COVID-19,PA,,,10.0,Unclear,covid-chestxray-dataset/images/1.CXRCTThoraximagesofCOVID-19fromSingapore.pdf-001-fig2b.png,67c8e3e1b6af84e1de192db1ca86535d
+treino/covid/p114_0165.png,treino,covid,114,Pneumonia/Viral/COVID-19,PA,,,0.0,Unclear,covid-chestxray-dataset/images/1.CXRCTThoraximagesofCOVID-19fromSingapore.pdf-002-fig3a.png,76dea3c0b2726039a5bc18c13fc8cc0b
+treino/covid/p114_0166.png,treino,covid,114,Pneumonia/Viral/COVID-19,PA,,,7.0,Unclear,covid-chestxray-dataset/images/1.CXRCTThoraximagesofCOVID-19fromSingapore.pdf-002-fig3b.png,90f96bcca10a4a145a73f4d83748b63e
+treino/covid/p115_0167.png,treino,covid,115,Pneumonia/Viral/COVID-19,PA,,,0.0,Unclear,covid-chestxray-dataset/images/1.CXRCTThoraximagesofCOVID-19fromSingapore.pdf-003-fig4a.png,8ece3a9898367b80f1aa0425d5ffe393
+treino/covid/p115_0168.png,treino,covid,115,Pneumonia/Viral/COVID-19,PA,,,5.0,Unclear,covid-chestxray-dataset/images/1.CXRCTThoraximagesofCOVID-19fromSingapore.pdf-003-fig4b.png,de0fa11f50d637af3af266628464513d
+treino/covid/p116_0169.png,treino,covid,116,Pneumonia/Viral/COVID-19,AP,M,55.0,6.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-24-day6.jpg,21603654fe7849fc4e4e9c6bedc703b4
+treino/covid/p116_0170.png,treino,covid,116,Pneumonia/Viral/COVID-19,AP,M,55.0,7.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-24-day7.jpg,c47afcb0f74cf863e0617aa5021a55ea
+treino/covid/p116_0171.png,treino,covid,116,Pneumonia/Viral/COVID-19,AP Supine,M,55.0,12.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-24-day12.jpg,94beee8ea75fd9a844a0ea79098a85bf
+treino/covid/p117_0172.png,treino,covid,117,Pneumonia/Viral/COVID-19,PA,M,50.0,0.0,Unclear,covid-chestxray-dataset/images/covid-19-pneumonia-evolution-over-a-week-1-day0-PA.jpg,e2bbefbc9ce5c7e85fbc020e8dc00b94
+treino/covid/p117_0173.png,treino,covid,117,Pneumonia/Viral/COVID-19,AP Supine,M,50.0,3.0,Unclear,covid-chestxray-dataset/images/covid-19-pneumonia-evolution-over-a-week-1-day3.jpg,820c48bae96603fa10f5ded2e3d27e68
+treino/covid/p117_0174.png,treino,covid,117,Pneumonia/Viral/COVID-19,AP Supine,M,50.0,4.0,Unclear,covid-chestxray-dataset/images/covid-19-pneumonia-evolution-over-a-week-1-day4.jpg,dbcd78a18b56d6f110cc2030bb2ad9bf
+treino/covid/p117_0175.png,treino,covid,117,Pneumonia/Viral/COVID-19,AP Supine,M,50.0,6.0,Unclear,covid-chestxray-dataset/images/covid-19-pneumonia-evolution-over-a-week-1-day6.jpg,8d025124330b688117e89b3f1be48301
+treino/covid/p118_0176.png,treino,covid,118,Pneumonia/Viral/COVID-19,PA,F,71.0,3.0,Y,covid-chestxray-dataset/images/53EC07C9-5CC6-4BE4-9B6F-D7B0D72AAA7E.jpeg,34710f65dfc7ed74c1abc362d0a70f3d
+teste/covid/p132_0177.png,teste,covid,132,Pneumonia/Viral/COVID-19,AP Supine,M,70.0,1.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-23-day1.jpg,2b49808bb03ee86fa993e2f4c21606b1
+teste/covid/p132_0178.png,teste,covid,132,Pneumonia/Viral/COVID-19,AP,M,70.0,3.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-23-day3.jpg,0fbba87f7ad034ee2e18b4a71757084b
+teste/covid/p132_0179.png,teste,covid,132,Pneumonia/Viral/COVID-19,AP,M,70.0,9.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-23-day9.jpg,841471c1b0ffaa2bcc1cdda1f52a84bc
+treino/covid/p137_0180.png,treino,covid,137,Pneumonia/Viral/COVID-19,AP,M,83.0,0.0,Y,covid-chestxray-dataset/images/A7E260CE-8A00-4C5F-A7F5-27336527A981.jpeg,468cedc55fc14bcbcf4ed4497ce38180
+val/covid/p138_0181.png,val,covid,138,Pneumonia/Viral/COVID-19,AP Supine,M,77.0,15.0,Y,covid-chestxray-dataset/images/RX-torace-a-letto-del-paziente-in-unica-proiezione-AP-1-1.jpeg,35cb8d4fd69ce16a4f9d9b97fc79534e
+treino/covid/p139_0182.png,treino,covid,139,Pneumonia/Viral/COVID-19,PA,M,45.0,2.0,Y,covid-chestxray-dataset/images/covid-19-caso-70-1-PA.jpg,7902818ab1c2ac22b15bf39ffa23db89
+treino/covid/p139_0183.png,treino,covid,139,Pneumonia/Viral/COVID-19,AP Supine,M,45.0,4.0,Y,covid-chestxray-dataset/images/covid-19-caso-70-2-APS.jpg,2f4184fba26b7c8d7e53dac2cbfeb9c6
+treino/covid/p140_0184.png,treino,covid,140,Pneumonia/Viral/COVID-19,PA,F,60.0,,Y,covid-chestxray-dataset/images/4e43e48d52c9e2d4c6c1fb9bc1544f_jumbo.jpeg,553bc6ee8d65f803a6ca481f1d887402
+treino/covid/p141_0185.png,treino,covid,141,Pneumonia/Viral/COVID-19,PA,M,65.0,,Y,covid-chestxray-dataset/images/covid-19-pneumonia-53.jpg,225911fb1c98000be454a1e992162ad8
+val/covid/p142_0186.png,val,covid,142,Pneumonia/Viral/COVID-19,AP,M,65.0,1.0,Y,covid-chestxray-dataset/images/post-intubuation-pneumomediastium-and-pneumothorax-background-covid-19-pneumonia-day1.jpg,2031a563b1c73e384ee3a8480cd9a300
+val/covid/p142_0187.png,val,covid,142,Pneumonia/Viral/COVID-19,AP,M,65.0,6.0,Y,covid-chestxray-dataset/images/post-intubuation-pneumomediastium-and-pneumothorax-background-covid-19-pneumonia-day6-1.jpg,e3b076386f8086c2ea0da10016f6acd0
+val/covid/p142_0188.png,val,covid,142,Pneumonia/Viral/COVID-19,AP,M,65.0,6.0,Y,covid-chestxray-dataset/images/post-intubuation-pneumomediastium-and-pneumothorax-background-covid-19-pneumonia-day6-2.jpg,e8fe0eb7db1d89edb20b7e0499973426
+val/covid/p142_0189.png,val,covid,142,Pneumonia/Viral/COVID-19,AP,M,65.0,7.0,Y,covid-chestxray-dataset/images/post-intubuation-pneumomediastium-and-pneumothorax-background-covid-19-pneumonia-day7.jpg,299d5c606e6bff6b6c69d529a7b64bca
+treino/covid/p143_0190.png,treino,covid,143,Pneumonia/Viral/COVID-19,AP,M,65.0,4.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-49-day4.jpg,acbbb97158fe8e5f34e9b6ee57d667b7
+treino/covid/p143_0191.png,treino,covid,143,Pneumonia/Viral/COVID-19,AP Supine,M,65.0,8.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-49-day8.jpg,abdd09487bea4fe8dac3bc6d18987b24
+val/covid/p144_0192.png,val,covid,144,Pneumonia/Viral/COVID-19,AP Supine,F,30.0,0.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-43-day0.jpeg,5a75fa1387c5a4e96bef3c943a0860c1
+val/covid/p144_0193.png,val,covid,144,Pneumonia/Viral/COVID-19,AP Supine,F,30.0,2.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-43-day2.jpeg,479c943b50e9f15c5d33b5430a0f03d0
+teste/covid/p145_0194.png,teste,covid,145,Pneumonia/Viral/COVID-19,AP Supine,F,35.0,4.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-40.jpg,d3a7f0678c2c4d5c97d46e502f11e8ab
+treino/covid/p146_0195.png,treino,covid,146,Pneumonia/Viral/COVID-19,AP,M,85.0,,Y,covid-chestxray-dataset/images/covid-19-pneumonia-42.jpeg,d89bfc0ec5cd3cd6b7139f0797aa2ef9
+treino/covid/p147_0196.png,treino,covid,147,Pneumonia/Viral/COVID-19,AP,F,50.0,0.0,,covid-chestxray-dataset/images/da9e9aac-de8c-44c7-ba57-e7cc8e4caaba.annot.original.jpeg,355b12b8e59caf2984149615300f3a39
+teste/covid/p148_0197.png,teste,covid,148,Pneumonia/Viral/COVID-19,AP,M,41.0,11.0,,covid-chestxray-dataset/images/4ad30bc6-2da0-4f84-bc9b-62acabfd518a.annot.original.png,624af87f9edfc6b125be9f4a7dcea181
+treino/covid/p149_0198.png,treino,covid,149,Pneumonia/Viral/COVID-19,PA,M,40.0,10.0,,covid-chestxray-dataset/images/fff49165-b22d-4bb4-b9d1-d5d62c52436c.annot.original.png,eafe3db974576aa771d14e113827d1a3
+treino/covid/p150_0199.png,treino,covid,150,Pneumonia/Viral/COVID-19,AP,M,28.0,8.0,Unclear,covid-chestxray-dataset/images/figure1-5e7c1b8d98c29ab001275405-98.jpeg,89f575de95b5e6b359b92589dfdf9074
+treino/covid/p150_0200.png,treino,covid,150,Pneumonia/Viral/COVID-19,AP,M,28.0,13.0,Unclear,covid-chestxray-dataset/images/figure1-5e7c1b8d98c29ab001275405-98-later.jpeg,a9c7cd84cd0855ca5addc6c11928abcf
+teste/covid/p151_0201.png,teste,covid,151,Pneumonia/Viral/COVID-19,AP,,,12.0,Y,covid-chestxray-dataset/images/radiol.2020201160.fig2a.jpeg,7e936fa51f4f6669a8df4bdc1118d17b
+treino/covid/p152_0202.png,treino,covid,152,Pneumonia/Viral/COVID-19,AP,,,5.0,Y,covid-chestxray-dataset/images/radiol.2020201160.fig2b.jpeg,2b7c7f254cbcb38a68dc16cd5b0d131a
+val/covid/p153_0203.png,val,covid,153,Pneumonia/Viral/COVID-19,AP,,,3.0,Y,covid-chestxray-dataset/images/radiol.2020201160.fig2c.jpeg,6d8a9beb949677dc23245c834412ca5f
+treino/covid/p154_0204.png,treino,covid,154,Pneumonia/Viral/COVID-19,AP,,,10.0,Y,covid-chestxray-dataset/images/radiol.2020201160.fig2d.jpeg,56b5342e773f775e6a23d83015116c73
+treino/covid/p155_0205.png,treino,covid,155,Pneumonia/Viral/COVID-19,AP,,,,Y,covid-chestxray-dataset/images/radiol.2020201160.fig3a.jpeg,cd9744ff3d78461493d6bb74e82cd1e7
+teste/covid/p156_0206.png,teste,covid,156,Pneumonia/Viral/COVID-19,AP,,,,Y,covid-chestxray-dataset/images/radiol.2020201160.fig3b.jpeg,d2bd2f1f82e19e46522deb2674df5b04
+treino/covid/p157_0207.png,treino,covid,157,Pneumonia/Viral/COVID-19,AP,,,,Y,covid-chestxray-dataset/images/radiol.2020201160.fig3c.jpeg,d4d08ca8e53a2474a8d18303f1b95618
+treino/covid/p158_0208.png,treino,covid,158,Pneumonia/Viral/COVID-19,AP,,,,Y,covid-chestxray-dataset/images/radiol.2020201160.fig3d.jpeg,cc88225cd45fd5c5d61571d5d4d640fa
+treino/covid/p159_0209.png,treino,covid,159,Pneumonia/Viral/COVID-19,AP,,,,Y,covid-chestxray-dataset/images/radiol.2020201160.fig6b.jpeg,a0277849241b52902fdf40afa3282d7e
+treino/covid/p160_0210.png,treino,covid,160,Pneumonia/Viral/COVID-19,PA,M,44.0,4.0,Unclear,covid-chestxray-dataset/images/ryct.2020003.fig2-a.png,e177cd226b7516e34f1459573630a913
+treino/covid/p160_0211.png,treino,covid,160,Pneumonia/Viral/COVID-19,PA,M,44.0,5.0,Unclear,covid-chestxray-dataset/images/ryct.2020003.fig2-b.png,96ea2b70150dce72949c56ec58fa9142
+treino/covid/p160_0212.png,treino,covid,160,Pneumonia/Viral/COVID-19,PA,M,44.0,7.0,Unclear,covid-chestxray-dataset/images/ryct.2020003.fig2-c.png,b675d23f89714496676ada647adcc13b
+teste/covid/p161_0213.png,teste,covid,161,Pneumonia/Viral/COVID-19,PA,M,71.0,6.0,Y,covid-chestxray-dataset/images/radiol.2020200274.fig3d.png,e9bca78e0d6811bea5e5397f18785b59
+treino/covid/p162_0214.png,treino,covid,162,Pneumonia/Viral/COVID-19,PA,M,45.0,,Y,covid-chestxray-dataset/images/covid-19-pneumonia-8.jpg,48508505508adbfc97343e763545a8d2
+treino/covid/p163_0215.png,treino,covid,163,Pneumonia/Viral/COVID-19,PA,M,70.0,0.0,,covid-chestxray-dataset/images/covid-19-pneumonia-20-pa-on-admission.jpg,6644b322aeca9a756ee7520df5f61f67
+treino/covid/p163_0216.png,treino,covid,163,Pneumonia/Viral/COVID-19,PA,M,70.0,2.0,,covid-chestxray-dataset/images/covid-19-pneumonia-20.jpg,0a306dad221201ba93cf27bf4f07038b
+val/covid/p164_0217.png,val,covid,164,Pneumonia/Viral/COVID-19,PA,M,75.0,1.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-22-day1-pa.png,29fb893d25709f5575d4a2234e65438b
+val/covid/p164_0218.png,val,covid,164,Pneumonia/Viral/COVID-19,PA,M,75.0,2.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-22-day2-pa.png,d5958eb7b7f3de9884e77368565aac86
+treino/covid/p165_0219.png,treino,covid,165,Pneumonia/Viral/COVID-19,AP,F,,,Y,covid-chestxray-dataset/images/covid-19-pneumonia-34.png,4e65b7221de23f9591cb10163b9bfd53
+teste/covid/p166_0220.png,teste,covid,166,Pneumonia/Viral/COVID-19,PA,M,50.0,,Y,covid-chestxray-dataset/images/covid-19-pneumonia-38-pa.jpg,99d0be7c675377f7864663645f71596b
+treino/covid/p167_0221.png,treino,covid,167,Pneumonia/Viral/COVID-19,PA,M,75.0,,Y,covid-chestxray-dataset/images/covid-19-pneumonia-35-1.jpg,0dba99375eaf317a5ea2b610ba632a16
+treino/covid/p167_0222.png,treino,covid,167,Pneumonia/Viral/COVID-19,PA,M,75.0,,Y,covid-chestxray-dataset/images/covid-19-pneumonia-35-2.jpg,28fbdfcafc32d7e86f21e84762f4d0e4
+treino/covid/p168_0223.png,treino,covid,168,Pneumonia/Viral/COVID-19,AP,F,35.0,0.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-41-day-0.jpg,203d774edd9025f9834d1394734fffd0
+treino/covid/p168_0224.png,treino,covid,168,Pneumonia/Viral/COVID-19,AP,F,35.0,2.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-41-day-2.jpg,1213410b9e25c746846b733d198009f0
+treino/covid/p169_0225.png,treino,covid,169,Pneumonia/Viral/COVID-19,PA,M,60.0,0.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-44-day-0.jpeg,8176713107e1d2cca865119d9884556e
+treino/covid/p169_0226.png,treino,covid,169,Pneumonia/Viral/COVID-19,AP,M,60.0,8.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-44-day-8.jpeg,eaed0b1610f40e23c5546ae8d1730094
+treino/nao_covid/p170_0227.png,treino,nao_covid,170,Pneumonia/Viral/SARS,PA,M,23.0,,,covid-chestxray-dataset/images/wong-0000.jpg,ad1e0abee241903e231faf586196cb36
+treino/nao_covid/p171_0228.png,treino,nao_covid,171,Pneumonia/Viral/SARS,PA,F,23.0,0.0,,covid-chestxray-dataset/images/wong-0002.jpg,4d5ecb93923508f98453e9bbc54f1ec7
+treino/nao_covid/p171_0229.png,treino,nao_covid,171,Pneumonia/Viral/SARS,PA,F,23.0,5.0,,covid-chestxray-dataset/images/wong-0003.jpg,504dc34b7add7bccf1167b6d383f2d57
+treino/nao_covid/p171_0230.png,treino,nao_covid,171,Pneumonia/Viral/SARS,PA,F,23.0,7.0,,covid-chestxray-dataset/images/wong-0004.jpg,e3e49fb578f5f7a670f44f6f97a42c82
+teste/nao_covid/p172_0231.png,teste,nao_covid,172,Pneumonia/Viral/SARS,PA,M,76.0,,,covid-chestxray-dataset/images/wong-0005.jpg,5c9602072fc9cac69f4ea976e3e07ffa
+treino/nao_covid/p173_0232.png,treino,nao_covid,173,No Finding,PA,F,70.0,,Y,covid-chestxray-dataset/images/covid-19-pneumonia-58-prior.jpg,f405f2276b2cc8818284e51fc2918c81
+treino/covid/p173_0233.png,treino,covid,173,Pneumonia/Viral/COVID-19,AP,F,70.0,3.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-58-day-3.jpg,cc55188f761ddbba604f7932da907389
+treino/covid/p173_0234.png,treino,covid,173,Pneumonia/Viral/COVID-19,AP,F,70.0,7.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-58-day-7.jpg,11558acebef8218a0f612b8b131cbe8a
+treino/covid/p173_0235.png,treino,covid,173,Pneumonia/Viral/COVID-19,AP,F,70.0,9.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-58-day-9.jpg,0bf2d6d434b19bf7750f11495d59459a
+treino/covid/p173_0236.png,treino,covid,173,Pneumonia/Viral/COVID-19,AP,F,70.0,10.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-58-day-10.jpg,edb668ef7280ea9345762218543a1ebf
+treino/covid/p174_0237.png,treino,covid,174,Pneumonia/Viral/COVID-19,PA,F,30.0,,Y,covid-chestxray-dataset/images/covid-19-pneumonia-mild.JPG,5cf38f37f2bb7230c6f804e1e0f9948a
+treino/covid/p175_0238.png,treino,covid,175,Pneumonia/Viral/COVID-19,AP,M,85.0,,Y,covid-chestxray-dataset/images/covid-19-pneumonia-67.jpeg,a2d9d5adab7d51175372cb952c8432d2
+treino/covid/p176_0239.png,treino,covid,176,Pneumonia/Viral/COVID-19,AP,,,3.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-bilateral.jpg,278bab622a83e02f072b8156b9a2f9db
+val/covid/p177_0240.png,val,covid,177,Pneumonia/Viral/COVID-19,PA,M,,0.0,Y,covid-chestxray-dataset/images/16663_1_1.jpg,2b385084904ca74703037e2309565ec0
+treino/covid/p178_0241.png,treino,covid,178,Pneumonia/Viral/COVID-19,PA,F,72.0,0.0,Y,covid-chestxray-dataset/images/16660_1_1.jpg,d96bd11cf99d99d5e7a3414818106794
+treino/covid/p178_0242.png,treino,covid,178,Pneumonia/Viral/COVID-19,PA,F,72.0,0.0,Y,covid-chestxray-dataset/images/16660_2_1.jpg,2fda548e3ce555252f468ed0423839fc
+treino/covid/p178_0243.png,treino,covid,178,Pneumonia/Viral/COVID-19,PA,F,72.0,1.0,Y,covid-chestxray-dataset/images/16660_3_1.jpg,b744fe946b99791ed5d1371adfb084c3
+treino/covid/p178_0244.png,treino,covid,178,Pneumonia/Viral/COVID-19,PA,F,72.0,2.0,Y,covid-chestxray-dataset/images/16660_4_1.jpg,27d2d1eb32529d74a3f7efc7b5c3db1e
+treino/covid/p178_0245.png,treino,covid,178,Pneumonia/Viral/COVID-19,PA,F,72.0,3.0,Y,covid-chestxray-dataset/images/16660_5_1.jpg,3551b0aa7800cb0f915cad38803791f9
+treino/covid/p179_0246.png,treino,covid,179,Pneumonia/Viral/COVID-19,AP,M,56.0,-5.0,Y,covid-chestxray-dataset/images/16654_1_1.png,7dfc7c6ec83f245894dcd16333edb5df
+treino/covid/p179_0247.png,treino,covid,179,Pneumonia/Viral/COVID-19,AP,M,56.0,0.0,Y,covid-chestxray-dataset/images/16654_2_1.jpg,06be6030d700d2595762326018a6f81c
+treino/covid/p179_0248.png,treino,covid,179,Pneumonia/Viral/COVID-19,AP,M,56.0,2.0,Y,covid-chestxray-dataset/images/16654_4_1.jpg,0105f02f6887ccde51e4f7450aecf22a
+treino/covid/p180_0249.png,treino,covid,180,Pneumonia/Viral/COVID-19,AP Supine,M,61.0,,Unclear,covid-chestxray-dataset/images/16691_1_1.jpg,924e7d1b93a4bb3c37ea9783e4fd2694
+treino/covid/p181_0250.png,treino,covid,181,Pneumonia/Viral/COVID-19,AP,F,53.0,5.0,Y,covid-chestxray-dataset/images/16674_1_1.jpg,0ffe4edf9053a36d37184307ea7bb245
+teste/covid/p182_0251.png,teste,covid,182,Pneumonia/Viral/COVID-19,PA,M,34.0,0.0,Unclear,covid-chestxray-dataset/images/16672_1_1.jpg,bde727200e1c6d5264525a4d9cfc8301
+teste/covid/p183_0252.png,teste,covid,183,Pneumonia/Viral/COVID-19,AP,F,30.0,0.0,Y,covid-chestxray-dataset/images/16669_1_1.jpeg,17a0b0ccc544b00d7fc38ee0224a61de
+teste/covid/p183_0253.png,teste,covid,183,Pneumonia/Viral/COVID-19,PA,F,30.0,2.0,Y,covid-chestxray-dataset/images/16669_3_1.jpeg,0432cd6c3cc7c662a3a41a6a702d7eeb
+treino/covid/p184_0254.png,treino,covid,184,Pneumonia/Viral/COVID-19,PA,F,29.0,3.0,Unclear,covid-chestxray-dataset/images/16664_1_1.jpg,c221a79bc6346bbcb6eca0c13a3c84ea
+treino/covid/p185_0255.png,treino,covid,185,Pneumonia/Viral/COVID-19,AP Supine,F,78.0,3.0,Unclear,covid-chestxray-dataset/images/ajr.20.23034.pdf-001.png,ccfa0d88179cdd5e2dd930f13f079421
+treino/covid/p185_0256.png,treino,covid,185,Pneumonia/Viral/COVID-19,AP Supine,F,78.0,7.0,Unclear,covid-chestxray-dataset/images/ajr.20.23034.pdf-003.png,b2b7625cb1ca7c9cc7537fa2eca9bb0d
+teste/covid/p187_0257.png,teste,covid,187,Pneumonia/Viral/COVID-19,PA,M,50.0,8.0,,covid-chestxray-dataset/images/yxppt-2020-02-19_00-51-27_287214-day8.jpg,7cb833897612ad6a0b9c6edfac99a911
+teste/covid/p187_0258.png,teste,covid,187,Pneumonia/Viral/COVID-19,AP Supine,M,50.0,10.0,,covid-chestxray-dataset/images/yxppt-2020-02-19_00-51-27_287214-day10.jpg,f0a6619b8fdcf2249b6bd63fefd16460
+teste/covid/p187_0259.png,teste,covid,187,Pneumonia/Viral/COVID-19,AP Supine,M,50.0,12.0,,covid-chestxray-dataset/images/yxppt-2020-02-19_00-51-27_287214-day12.jpg,ca83f95ef0d99239af918fd42f569859
+val/covid/p188_0260.png,val,covid,188,Pneumonia/Viral/COVID-19,PA,F,70.0,,Unclear,covid-chestxray-dataset/images/ae6c954c0039de4b5edee53865ffee43-e6c8-0.jpg,fa8fa670abef97d7dd389a4c4e9e83ab
+treino/covid/p189_0261.png,treino,covid,189,Pneumonia/Viral/COVID-19,PA,M,61.0,10.0,Unclear,covid-chestxray-dataset/images/6b3bdbc31f65230b8cdcc3cef5f8ba8a-40ac-0.jpg,bc0cad8694cba5473b06c1daf2de4ef4
+treino/covid/p190_0262.png,treino,covid,190,Pneumonia/Viral/COVID-19,AP,M,58.0,,Unclear,covid-chestxray-dataset/images/88de9d8c39e946abd495b37cd07d89e5-0666-0.jpg,9458b69636d4d232a60a5dcc9dbba84e
+treino/covid/p190_0263.png,treino,covid,190,Pneumonia/Viral/COVID-19,PA,M,58.0,,Unclear,covid-chestxray-dataset/images/88de9d8c39e946abd495b37cd07d89e5-2ee6-0.jpg,f2742474287dcf8f43c35e359dad2e73
+treino/covid/p190_0264.png,treino,covid,190,Pneumonia/Viral/COVID-19,PA,M,58.0,,Unclear,covid-chestxray-dataset/images/88de9d8c39e946abd495b37cd07d89e5-6531-0.jpg,8e63b598e13c608803a82177dbd3f839
+val/covid/p191_0265.png,val,covid,191,Pneumonia/Viral/COVID-19,AP Supine,,70.0,,Unclear,covid-chestxray-dataset/images/67d668e570c242404ba82c7cbe2ca8f2-05be-0.jpg,e2801287e6cf3720528a812226e94a10
+val/covid/p191_0266.png,val,covid,191,Pneumonia/Viral/COVID-19,AP Supine,,70.0,,Unclear,covid-chestxray-dataset/images/67d668e570c242404ba82c7cbe2ca8f2-0015-0.jpg,59bacb974320e0850af673bc91ceba54
+treino/covid/p192_0267.png,treino,covid,192,Pneumonia/Viral/COVID-19,PA,,,0.0,Unclear,covid-chestxray-dataset/images/AR-1.jpg,a6ded730a966b310c477c86d48c7a0eb
+treino/covid/p192_0268.png,treino,covid,192,Pneumonia/Viral/COVID-19,PA,,,4.0,Unclear,covid-chestxray-dataset/images/AR-2.jpg,67647f82fa6a01d72fd18594139e704e
+treino/covid/p193_0269.png,treino,covid,193,Pneumonia/Viral/COVID-19,PA,M,83.0,,Unclear,covid-chestxray-dataset/images/2-chest-filmc.jpg,5e35ec70188162bcf07c4cfc7b981f5d
+teste/covid/p194_0270.png,teste,covid,194,Pneumonia/Viral/COVID-19,PA,M,64.0,14.0,Unclear,covid-chestxray-dataset/images/paving.jpg,dc6ed0f6df8279df4251cdec590e3ed7
+treino/covid/p195_0271.png,treino,covid,195,Pneumonia/Viral/COVID-19,PA,M,83.0,,Unclear,covid-chestxray-dataset/images/7-fatal-covid19.jpg,a3f7b33b9fae3fe3f5d440fc8bc70919
+teste/covid/p196_0272.png,teste,covid,196,Pneumonia/Viral/COVID-19,PA,M,73.0,1.0,Unclear,covid-chestxray-dataset/images/extubation-1.jpg,a132e3b0f6e2542281b0b9c69172d821
+teste/covid/p196_0273.png,teste,covid,196,Pneumonia/Viral/COVID-19,PA,M,73.0,4.0,Unclear,covid-chestxray-dataset/images/extubation-4.jpg,b5568a3a42a248ef94bb855470aa8628
+teste/covid/p196_0274.png,teste,covid,196,Pneumonia/Viral/COVID-19,PA,M,73.0,8.0,Unclear,covid-chestxray-dataset/images/extubation-8.jpg,1b106e7a9e31a8e9f81800a017cc6495
+teste/covid/p196_0275.png,teste,covid,196,Pneumonia/Viral/COVID-19,PA,M,73.0,13.0,Unclear,covid-chestxray-dataset/images/extubation-13.jpg,a2f1ea3af4421f54e711dc4b8720c627
+treino/covid/p197_0276.png,treino,covid,197,Pneumonia/Viral/COVID-19,AP,F,72.0,5.0,Unclear,covid-chestxray-dataset/images/16724_1_1.jpg,f583402632d1033ec37ae74bc4d60e11
+treino/covid/p197_0277.png,treino,covid,197,Pneumonia/Viral/COVID-19,AP,F,72.0,2.0,Unclear,covid-chestxray-dataset/images/16673_2_1.jpg,8484d8b813b1d5947fa2aa21ae6b2e1a
+val/covid/p198_0278.png,val,covid,198,Pneumonia/Viral/COVID-19,PA,F,74.0,0.0,Y,covid-chestxray-dataset/images/16708_1_1.jpg,d0032575f1d04646f385232fc245e50c
+val/covid/p198_0279.png,val,covid,198,Pneumonia/Viral/COVID-19,PA,F,74.0,2.0,Y,covid-chestxray-dataset/images/16708_4_1.jpg,43a0c38e5e39b31e4247553abaa8ad7d
+val/covid/p198_0280.png,val,covid,198,Pneumonia/Viral/COVID-19,PA,F,74.0,8.0,Y,covid-chestxray-dataset/images/16708_5_1.jpg,739ec968f66536eb30d8168c2fb2b113
+treino/covid/p199_0281.png,treino,covid,199,Pneumonia/Viral/COVID-19,AP,F,65.0,0.0,Y,covid-chestxray-dataset/images/16706_1_1.png,1dc21ebfd12a94d9d9c3a4ad31a0db02
+treino/covid/p200_0282.png,treino,covid,200,Pneumonia/Viral/COVID-19,AP Supine,M,88.0,7.0,Y,covid-chestxray-dataset/images/case_71_figura1.png,d627f2019866fa9778181cbb51fb698e
+treino/covid/p202_0283.png,treino,covid,202,Pneumonia/Viral/COVID-19,AP Supine,M,83.0,3.0,Y,covid-chestxray-dataset/images/case_76_1-3.png,997a49c2b1252978008966b00800e537
+treino/covid/p203_0284.png,treino,covid,203,Pneumonia/Viral/COVID-19,AP,F,45.0,0.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-101.png,9a1714597e3d26857c5622fbd22fa042
+treino/covid/p204_0285.png,treino,covid,204,Pneumonia/Viral/COVID-19,PA,M,45.0,5.0,Y,covid-chestxray-dataset/images/covid-19-pneumonia-93.png,f2a560d87500819352cd5ae49c54475c
+teste/covid/p205_0286.png,teste,covid,205,Pneumonia/Viral/COVID-19,AP,M,55.0,1.0,Unclear,covid-chestxray-dataset/images/covid-19-pneumonia-progression-and-regression-day1.jpg,cbbe5f27f01ae9347f32a703fc23095a
+teste/covid/p205_0287.png,teste,covid,205,Pneumonia/Viral/COVID-19,AP,M,55.0,6.0,Unclear,covid-chestxray-dataset/images/covid-19-pneumonia-progression-and-regression-day6.jpg,496aca655f2549c0367d65342107c258
+teste/covid/p205_0288.png,teste,covid,205,Pneumonia/Viral/COVID-19,AP Supine,M,55.0,11.0,Unclear,covid-chestxray-dataset/images/covid-19-pneumonia-progression-and-regression-day11.jpg,3c94e69c20ed5fec74460d79ed36832a
+teste/covid/p205_0289.png,teste,covid,205,Pneumonia/Viral/COVID-19,AP Supine,M,55.0,13.0,Unclear,covid-chestxray-dataset/images/covid-19-pneumonia-progression-and-regression-day13.jpg,d57c73e5b863506699dde8eb1e122328
+teste/covid/p205_0290.png,teste,covid,205,Pneumonia/Viral/COVID-19,AP,M,55.0,20.0,Unclear,covid-chestxray-dataset/images/covid-19-pneumonia-progression-and-regression-day20.jpg,328493917aefbf2bd7b8676777a3d68d
+teste/covid/p205_0291.png,teste,covid,205,Pneumonia/Viral/COVID-19,AP,M,55.0,24.0,Unclear,covid-chestxray-dataset/images/covid-19-pneumonia-progression-and-regression-day24.jpg,83ba196d206f33025ac405ce907e3af2
+teste/covid/p205_0292.png,teste,covid,205,Pneumonia/Viral/COVID-19,AP,M,55.0,28.0,Unclear,covid-chestxray-dataset/images/covid-19-pneumonia-progression-and-regression-day28.jpg,f7c827e09d676c75f7ff4b10d07ae29e
+val/covid/p206_0293.png,val,covid,206,Pneumonia/Viral/COVID-19,PA,M,48.0,5.0,Y,covid-chestxray-dataset/images/16747_1_1.jpg,f54a42ef95fdac2909eca02f2cf37e0f
+val/covid/p206_0294.png,val,covid,206,Pneumonia/Viral/COVID-19,AP,M,48.0,8.0,Y,covid-chestxray-dataset/images/16747_2_1.jpg,841a436f5a02e00635470952ee7021ff
+val/covid/p206_0295.png,val,covid,206,Pneumonia/Viral/COVID-19,AP,M,48.0,12.0,Y,covid-chestxray-dataset/images/16747_3_1.jpg,ccbdba29950d57d772f886f8425531fc
+treino/nao_covid/p210_0296.png,treino,nao_covid,210,No Finding,PA,M,27.0,,Y,covid-chestxray-dataset/images/16745_2_1.PNG,cc4dda7a40b89d54d810ffffb5c736f8
+treino/nao_covid/p211_0297.png,treino,nao_covid,211,No Finding,PA,F,39.0,,Y,covid-chestxray-dataset/images/16745_3_1.png,bbfe0ecc963332e6186bc4ab1f79e563
+treino/covid/p212_0298.png,treino,covid,212,Pneumonia/Viral/COVID-19,AP,,43.0,,Y,covid-chestxray-dataset/images/16745_4_1.png,c406d87bcfc9dda1a0609fbf1021ab6c
+treino/covid/p213_0299.png,treino,covid,213,Pneumonia/Viral/COVID-19,PA,,46.0,,Y,covid-chestxray-dataset/images/16745_5_1.png,d204058f865e19ce3331c61aa6daebd4
+treino/nao_covid/p214_0300.png,treino,nao_covid,214,No Finding,PA,,43.0,,Y,covid-chestxray-dataset/images/16745_6_1.png,2a1211b2045411e57b38970c1a6e8c83
+val/covid/p215_0301.png,val,covid,215,Pneumonia/Viral/COVID-19,AP,,38.0,,Y,covid-chestxray-dataset/images/16745_7_1.png,549794bc5ab3594c8c946ca4e4606a3c
+treino/covid/p216_0302.png,treino,covid,216,Pneumonia/Viral/COVID-19,AP,M,58.0,0.0,Y,covid-chestxray-dataset/images/16744_1_1.jpg,37137ae66ebb2df3af733c2c97b63239
+treino/covid/p219_0303.png,treino,covid,219,Pneumonia/Viral/COVID-19,AP Supine,M,,0.0,Unclear,covid-chestxray-dataset/images/b343e657.jpg,54da4cce19cac662a16e70827d7c3592
+treino/covid/p219_0304.png,treino,covid,219,Pneumonia/Viral/COVID-19,AP Supine,M,,5.0,Unclear,covid-chestxray-dataset/images/53c9be49.jpg,9b25c8ee8571971f82dd91ab61264278
+treino/covid/p221_0305.png,treino,covid,221,Pneumonia/Viral/COVID-19,AP Supine,M,,2.0,Unclear,covid-chestxray-dataset/images/bd3ceeb6.jpg,4c3c30b438adfc32f0aaabcf777c4118
+treino/covid/p221_0306.png,treino,covid,221,Pneumonia/Viral/COVID-19,PA,M,,21.0,Unclear,covid-chestxray-dataset/images/2168a917.jpg,08b9684aef077bc4d591fd2c557260ff
+treino/covid/p222_0307.png,treino,covid,222,Pneumonia/Viral/COVID-19,AP Supine,F,,0.0,Unclear,covid-chestxray-dataset/images/61bc50d1.jpg,beef91dbffff1eb56a46a219a29f54de
+treino/covid/p222_0308.png,treino,covid,222,Pneumonia/Viral/COVID-19,AP Supine,F,,13.0,Unclear,covid-chestxray-dataset/images/87d50e40.jpg,7a54ae3309c9cf7e3fd76624ab40fff2
+val/covid/p223_0309.png,val,covid,223,Pneumonia/Viral/COVID-19,PA,M,,0.0,Unclear,covid-chestxray-dataset/images/5f619d7e.jpg,1a9f1b766792053e690e8d0b618c0fef
+teste/covid/p224_0310.png,teste,covid,224,Pneumonia/Viral/COVID-19,AP Supine,F,,16.0,Unclear,covid-chestxray-dataset/images/a38e1877.jpg,838ba94c7a76e21668d714ff0399b41c
+val/covid/p225_0311.png,val,covid,225,Pneumonia/Viral/COVID-19,PA,M,,1.0,Unclear,covid-chestxray-dataset/images/4d98e1de.jpg,54f69e521c804a32726e381286b5f9dc
+val/covid/p225_0312.png,val,covid,225,Pneumonia/Viral/COVID-19,PA,M,,3.0,Unclear,covid-chestxray-dataset/images/80b5f00f.jpg,105dc0fa62114d1515a8234a73e364a8
+treino/covid/p226_0313.png,treino,covid,226,Pneumonia/Viral/COVID-19,AP Supine,M,,22.0,Unclear,covid-chestxray-dataset/images/00870a9c.jpg,20bdfcc4506c7f8d69e3a6e43b89e94d
+treino/covid/p226_0314.png,treino,covid,226,Pneumonia/Viral/COVID-19,AP Supine,M,,28.0,Unclear,covid-chestxray-dataset/images/35b446ce.jpg,bc9f0bf505e3e7ef4594d8b33c395059
+treino/covid/p226_0315.png,treino,covid,226,Pneumonia/Viral/COVID-19,AP Supine,M,,0.0,Unclear,covid-chestxray-dataset/images/90070cbc.jpg,f2914dcd58ba70478aa618c158e73a0c
+teste/covid/p227_0316.png,teste,covid,227,Pneumonia/Viral/COVID-19,PA,F,,0.0,Unclear,covid-chestxray-dataset/images/c0f74558.jpg,ff498038bbc6976dd18cf8fc730fb588
+treino/covid/p228_0317.png,treino,covid,228,Pneumonia/Viral/COVID-19,PA,F,,1.0,Unclear,covid-chestxray-dataset/images/f6575117.jpg,6f6b3c416846de0531581eb48d3324c2
+treino/covid/p228_0318.png,treino,covid,228,Pneumonia/Viral/COVID-19,PA,F,,5.0,Unclear,covid-chestxray-dataset/images/ac4f6e4e.jpg,0b39e7d1b36cf11669e6cee228850462
+treino/covid/p229_0319.png,treino,covid,229,Pneumonia/Viral/COVID-19,PA,F,,0.0,Unclear,covid-chestxray-dataset/images/2cd63b76.jpg,b5b4ee1cf3b73ab1ef370778094003ca
+treino/covid/p230_0320.png,treino,covid,230,Pneumonia/Viral/COVID-19,AP Supine,M,,7.0,Unclear,covid-chestxray-dataset/images/262a70ca.jpg,f6c76e5953a9a99989bfe637e47acce0
+treino/covid/p230_0321.png,treino,covid,230,Pneumonia/Viral/COVID-19,PA,M,,20.0,Unclear,covid-chestxray-dataset/images/19abe1f3.jpg,f680731d1442b9d3bb24bb1a19fc838a
+treino/covid/p232_0322.png,treino,covid,232,Pneumonia/Viral/COVID-19,PA,M,,-4.0,Unclear,covid-chestxray-dataset/images/bb0e626a.jpg,8ee57b2cfd0c89ed81b6cb2e69d4f0af
+treino/covid/p233_0323.png,treino,covid,233,Pneumonia/Viral/COVID-19,PA,M,,0.0,Unclear,covid-chestxray-dataset/images/441c9cdd.jpg,ba2ba652de8eefa53f01d7860ab1a3b9
+treino/covid/p234_0324.png,treino,covid,234,Pneumonia/Viral/COVID-19,PA,F,,2.0,Unclear,covid-chestxray-dataset/images/f64132c8.jpg,ac502b59f1b87d620744fecba671be8c
+treino/covid/p235_0325.png,treino,covid,235,Pneumonia/Viral/COVID-19,AP Supine,F,,1.0,Unclear,covid-chestxray-dataset/images/bfefde5d.jpg,ed20d882464fc7898a538c75e4c68b1a
+treino/covid/p235_0326.png,treino,covid,235,Pneumonia/Viral/COVID-19,AP Supine,F,,11.0,Unclear,covid-chestxray-dataset/images/9d36404d.jpg,b4b9ce8591a4146728c26145f2003adb
+treino/covid/p235_0327.png,treino,covid,235,Pneumonia/Viral/COVID-19,AP Supine,F,,12.0,Unclear,covid-chestxray-dataset/images/3dedeb92.jpg,12f0020e5254ef0138336bbcbd06e247
+treino/covid/p236_0328.png,treino,covid,236,Pneumonia/Viral/COVID-19,AP Supine,M,,4.0,Unclear,covid-chestxray-dataset/images/483f2ad8.jpg,a52c92e28c80d6d7fbcacc76b24b5097
+teste/covid/p237_0329.png,teste,covid,237,Pneumonia/Viral/COVID-19,PA,F,,0.0,Unclear,covid-chestxray-dataset/images/bd10d5e2.jpg,dd84737324b5ff2d77e36d0af89253ed
+treino/covid/p239_0330.png,treino,covid,239,Pneumonia/Viral/COVID-19,PA,M,,4.0,Unclear,covid-chestxray-dataset/images/a2eba651.jpg,0939dbac4cae09ffd47acb921d134612
+treino/covid/p240_0331.png,treino,covid,240,Pneumonia/Viral/COVID-19,PA,M,,0.0,Unclear,covid-chestxray-dataset/images/f8335316.jpg,dec042180b7bb7fae77bf4a4224800f3
+val/covid/p241_0332.png,val,covid,241,Pneumonia/Viral/COVID-19,AP Supine,M,,1.0,Unclear,covid-chestxray-dataset/images/4fed5061.jpg,a069cae2a3d7f44c1592c2e83462154f
+teste/covid/p242_0333.png,teste,covid,242,Pneumonia/Viral/COVID-19,PA,M,,0.0,Unclear,covid-chestxray-dataset/images/3b46de94.jpg,c8b18d2bbfde51dbbc8bf0d2ded1933b
+val/covid/p243_0334.png,val,covid,243,Pneumonia/Viral/COVID-19,PA,M,,3.0,Unclear,covid-chestxray-dataset/images/d9d6ca9a.jpg,22a7e1f4bd328490f30cc8d593f0f913
+val/covid/p243_0335.png,val,covid,243,Pneumonia/Viral/COVID-19,PA,M,,8.0,Unclear,covid-chestxray-dataset/images/a361d7b7.jpg,b3109fddcd8e1165992fc364a35cd2f6
+treino/covid/p244_0336.png,treino,covid,244,Pneumonia/Viral/COVID-19,AP Supine,M,,21.0,Unclear,covid-chestxray-dataset/images/d680397c.jpg,079945ee2b57e37217385d93fa965d28
+treino/covid/p244_0337.png,treino,covid,244,Pneumonia/Viral/COVID-19,AP Supine,M,,6.0,Unclear,covid-chestxray-dataset/images/d6494b39.jpg,112654b03a8a0342c318b779526d4d48
+treino/covid/p245_0338.png,treino,covid,245,Pneumonia/Viral/COVID-19,AP Supine,M,,2.0,Unclear,covid-chestxray-dataset/images/4fcafe41.jpg,b61fc64d9e9e9df35eb6452a5da3a08e
+treino/covid/p245_0339.png,treino,covid,245,Pneumonia/Viral/COVID-19,AP Supine,M,,49.0,Unclear,covid-chestxray-dataset/images/1880e301.jpg,028ec74edf2b19be4b04c8184632012f
+treino/covid/p245_0340.png,treino,covid,245,Pneumonia/Viral/COVID-19,AP Supine,M,,22.0,Unclear,covid-chestxray-dataset/images/ee2d1bf6.jpg,98c4757ffc9226a78c91b002ab0d378a
+treino/covid/p245_0341.png,treino,covid,245,Pneumonia/Viral/COVID-19,AP Supine,M,,29.0,Unclear,covid-chestxray-dataset/images/3248cc61.jpg,1efaa1c8607d61d87e7f7b1800075f06
+treino/covid/p245_0342.png,treino,covid,245,Pneumonia/Viral/COVID-19,AP Supine,M,,29.0,Unclear,covid-chestxray-dataset/images/3fd337c1.jpg,86eefb8282bcc5f1233e21a920bf5de3
+treino/covid/p246_0343.png,treino,covid,246,Pneumonia/Viral/COVID-19,AP Supine,M,,4.0,Unclear,covid-chestxray-dataset/images/887db78f.jpg,ecad88f5b660b4aac55e0b3c21ecb21b
+treino/covid/p246_0344.png,treino,covid,246,Pneumonia/Viral/COVID-19,AP Supine,M,,0.0,Unclear,covid-chestxray-dataset/images/527321ee.jpg,49574c569c6b721530651c9785a59467
+treino/covid/p247_0345.png,treino,covid,247,Pneumonia/Viral/COVID-19,AP Supine,M,,10.0,Unclear,covid-chestxray-dataset/images/333932bd.jpg,bcc92d73ad3ca23060583f6ff54ceebc
+treino/covid/p248_0346.png,treino,covid,248,Pneumonia/Viral/COVID-19,PA,M,,0.0,Unclear,covid-chestxray-dataset/images/e1446fe8.jpg,e01abc4345b6aade61fcddd7717b1ba1
+treino/covid/p249_0347.png,treino,covid,249,Pneumonia/Viral/COVID-19,AP Supine,M,,3.0,Unclear,covid-chestxray-dataset/images/c828e894.jpg,d607fb2190ea6647a42b846bfada7d5e
+treino/covid/p249_0348.png,treino,covid,249,Pneumonia/Viral/COVID-19,AP Supine,M,,43.0,Unclear,covid-chestxray-dataset/images/24035bda.jpg,71f2b05a5c1583ef7b572ee894128865
+treino/covid/p249_0349.png,treino,covid,249,Pneumonia/Viral/COVID-19,AP Supine,M,,59.0,Unclear,covid-chestxray-dataset/images/08d780ae.jpg,0ffc9fae560831415d75a758b7e2a4a3
+teste/covid/p250_0350.png,teste,covid,250,Pneumonia/Viral/COVID-19,AP Supine,F,,0.0,Unclear,covid-chestxray-dataset/images/cb706009.jpg,da03bdfeecc7b1626bc5c4617c863dc3
+teste/covid/p250_0351.png,teste,covid,250,Pneumonia/Viral/COVID-19,AP Supine,F,,1.0,Unclear,covid-chestxray-dataset/images/e1a4f870.jpg,052de66d4b12d2ca99abe713babfa3b3
+teste/covid/p250_0352.png,teste,covid,250,Pneumonia/Viral/COVID-19,AP Supine,F,,8.0,Unclear,covid-chestxray-dataset/images/1663b242.jpg,bd746deb51c2331b579f4daaf7d24f00
+teste/covid/p250_0353.png,teste,covid,250,Pneumonia/Viral/COVID-19,AP Supine,F,,18.0,Unclear,covid-chestxray-dataset/images/4c0fcf57.jpg,cf43429a39ab182c93c3b15267ce403e
+teste/covid/p250_0354.png,teste,covid,250,Pneumonia/Viral/COVID-19,AP Supine,F,,18.0,Unclear,covid-chestxray-dataset/images/a47dc73e.jpg,9e8b94b9f1f8ebb78f7a73c5cdea81c0
+teste/covid/p250_0355.png,teste,covid,250,Pneumonia/Viral/COVID-19,AP Supine,F,,21.0,Unclear,covid-chestxray-dataset/images/d7f2ee0f.jpg,92ee37ea9fd9f756fff7423ddf5b79b2
+teste/covid/p250_0356.png,teste,covid,250,Pneumonia/Viral/COVID-19,AP Supine,F,,24.0,Unclear,covid-chestxray-dataset/images/db96a050.jpg,9ed8c93f2730469d860e329d387fb8d8
+teste/nao_covid/p251_0357.png,teste,nao_covid,251,No Finding,PA,F,,-23.0,Unclear,covid-chestxray-dataset/images/2c35005f.jpg,ff8844d939eb4537ae51b7ee59531629
+teste/covid/p251_0358.png,teste,covid,251,Pneumonia/Viral/COVID-19,PA,F,,1.0,Unclear,covid-chestxray-dataset/images/d009d61f.jpg,82aefd7dd976b6fefa4415e065b2384a
+val/covid/p252_0359.png,val,covid,252,Pneumonia/Viral/COVID-19,PA,F,,0.0,Unclear,covid-chestxray-dataset/images/7afaaccc.jpg,1b452183f1614ae7beab7d8310a33922
+val/covid/p252_0360.png,val,covid,252,Pneumonia/Viral/COVID-19,PA,F,,16.0,Unclear,covid-chestxray-dataset/images/ec083e35.jpg,973d3fc20f7c0faba6f41f1ae89f8650
+val/covid/p252_0361.png,val,covid,252,Pneumonia/Viral/COVID-19,PA,F,,27.0,Unclear,covid-chestxray-dataset/images/c601f50d.jpg,75bf60e4cf6e9b673a5ee78671f528bd
+treino/nao_covid/p253_0362.png,treino,nao_covid,253,No Finding,PA,M,,-22.0,Unclear,covid-chestxray-dataset/images/ada8c494.jpg,cd70590cf28df9c904386429d35d9eb0
+treino/covid/p253_0363.png,treino,covid,253,Pneumonia/Viral/COVID-19,PA,M,,16.0,Unclear,covid-chestxray-dataset/images/8da14fff.jpg,83e9fefd820c836e10523578673f3c0b
+treino/covid/p253_0364.png,treino,covid,253,Pneumonia/Viral/COVID-19,PA,M,,0.0,Unclear,covid-chestxray-dataset/images/1052b0fe.jpg,9ed51102dd3a5205437cb9e1cd44766c
+treino/covid/p254_0365.png,treino,covid,254,Pneumonia/Viral/COVID-19,AP Supine,F,,0.0,Unclear,covid-chestxray-dataset/images/1f8a4a54.jpg,22f87760d7ae7a2de3bd1d99017e6f68
+treino/covid/p254_0366.png,treino,covid,254,Pneumonia/Viral/COVID-19,AP Supine,F,,0.0,Unclear,covid-chestxray-dataset/images/21982772.jpg,6e7993214e298ed2f4fe2c0970a22c6b
+treino/covid/p255_0367.png,treino,covid,255,Pneumonia/Viral/COVID-19,AP Supine,F,,1.0,Unclear,covid-chestxray-dataset/images/19073f37.jpg,b747fd6405d0bc67449ec8d42aaf278c
+treino/covid/p256_0368.png,treino,covid,256,Pneumonia/Viral/COVID-19,PA,M,,0.0,Unclear,covid-chestxray-dataset/images/8fc103ca.jpg,2ea8a22a0f73eb4f68097f892a77acd5
+val/covid/p257_0369.png,val,covid,257,Pneumonia/Viral/COVID-19,AP Supine,M,,0.0,Unclear,covid-chestxray-dataset/images/86d19bba.jpg,4edc2fafaa7ecd5dea46d35d4b908d8c
+treino/covid/p258_0370.png,treino,covid,258,Pneumonia/Viral/COVID-19,PA,M,,5.0,Unclear,covid-chestxray-dataset/images/f6d980a0.jpg,7c4daa6dd01cfbe325cb18fa9354d0da
+treino/covid/p259_0371.png,treino,covid,259,Pneumonia/Viral/COVID-19,PA,F,,0.0,Unclear,covid-chestxray-dataset/images/b9673e89.jpg,d6664d7c40b2dc879f158d9fc681dea0
+treino/covid/p261_0372.png,treino,covid,261,Pneumonia/Viral/COVID-19,AP Supine,M,,1.0,Unclear,covid-chestxray-dataset/images/1d435a4b.jpg,04bc6ccfbef73870714b50baf9d39dc0
+teste/covid/p263_0373.png,teste,covid,263,Pneumonia/Viral/COVID-19,PA,M,,0.0,Unclear,covid-chestxray-dataset/images/0a7faa2a.jpg,32a43f8614dc3a3299091e044945b421
+teste/covid/p263_0374.png,teste,covid,263,Pneumonia/Viral/COVID-19,AP Supine,M,,2.0,Unclear,covid-chestxray-dataset/images/b39f5cf9.jpg,bbcdb5d22f0949cfe366069bcb93f981
+teste/covid/p263_0375.png,teste,covid,263,Pneumonia/Viral/COVID-19,PA,M,,16.0,Unclear,covid-chestxray-dataset/images/5782ae15.jpg,cc4281a17115a176dc855b0664225af4
+treino/covid/p264_0376.png,treino,covid,264,Pneumonia/Viral/COVID-19,AP Supine,M,,0.0,Unclear,covid-chestxray-dataset/images/865336ed.jpg,db9fd9297b3fa680000ae01c4e1a3cb8
+treino/covid/p264_0377.png,treino,covid,264,Pneumonia/Viral/COVID-19,AP Supine,M,,5.0,Unclear,covid-chestxray-dataset/images/436a6348.jpg,7241e9c772a6df7fde97b4976c0c829a
+treino/covid/p264_0378.png,treino,covid,264,Pneumonia/Viral/COVID-19,PA,M,,10.0,Unclear,covid-chestxray-dataset/images/48c4542c.jpg,5e7ad9bb64fe1767dad0f869cdb48dd0
+treino/covid/p266_0379.png,treino,covid,266,Pneumonia/Viral/COVID-19,PA,F,,0.0,Unclear,covid-chestxray-dataset/images/c3829ecb.jpg,691f3fdd7e140e7b5c88f1e05514a904
+treino/covid/p267_0380.png,treino,covid,267,Pneumonia/Viral/COVID-19,AP Supine,M,,3.0,Unclear,covid-chestxray-dataset/images/5acb8ac5.jpg,5d0e51a75c65c0a431ba6617b54411c4
+treino/covid/p268_0381.png,treino,covid,268,Pneumonia/Viral/COVID-19,PA,F,,0.0,Unclear,covid-chestxray-dataset/images/a8ac1969.jpg,1ebdb73d7aefd222e77e04168c44ef52
+teste/covid/p269_0382.png,teste,covid,269,Pneumonia/Viral/COVID-19,PA,M,,29.0,Unclear,covid-chestxray-dataset/images/82a78c13.jpg,6b1ca260f0d9f04716ababda925354c9
+treino/covid/p270_0383.png,treino,covid,270,Pneumonia/Viral/COVID-19,PA,M,,13.0,Unclear,covid-chestxray-dataset/images/90986ce4.jpg,826183bea8ba49bb0499be27c1411eb3
+treino/nao_covid/p271_0384.png,treino,nao_covid,271,Pneumonia/Bacterial/Klebsiella,PA,M,52.0,3.0,,covid-chestxray-dataset/images/16646_1_1.jpg,181b4d0aa97648a9f166112cb32c0c2a
+val/nao_covid/p272_0385.png,val,nao_covid,272,Pneumonia,PA,F,55.0,3.0,,covid-chestxray-dataset/images/16583_1_1.jpg,ae5d87d43cbbf7dfbf6ea0ebddb1ae53
+val/nao_covid/p272_0386.png,val,nao_covid,272,Pneumonia,PA,F,55.0,59.0,,covid-chestxray-dataset/images/16583_3_1.jpg,dccfcf2ad490f78b32df5d72a21e11eb
+teste/nao_covid/p273_0387.png,teste,nao_covid,273,Pneumonia/Fungal/Pneumocystis,PA,M,34.0,30.0,,covid-chestxray-dataset/images/000001-2.jpg,87878d3bb4cc9226d693692ef0b0533e
+val/nao_covid/p276_0388.png,val,nao_covid,276,Pneumonia/Lipoid,PA,M,60.0,0.0,,covid-chestxray-dataset/images/000005-5-a.jpg,82f4dbf2727fa588806066ad3b4a8e7d
+treino/nao_covid/p277_0389.png,treino,nao_covid,277,Pneumonia/Viral/Varicella,AP,M,33.0,2.0,,covid-chestxray-dataset/images/000005-3.png,15b96d355ca54f04cc715a38501c56a8
+treino/nao_covid/p277_0390.png,treino,nao_covid,277,Pneumonia/Viral/Varicella,PA,M,33.0,3.0,,covid-chestxray-dataset/images/000006-2.png,9933b1a2b39c0482da7cb4e91180b099
+treino/nao_covid/p277_0391.png,treino,nao_covid,277,Pneumonia/Viral/Varicella,PA,M,33.0,12.0,,covid-chestxray-dataset/images/000007-2.png,9d1ed604ff0560aa00c294007a5c1816
+treino/nao_covid/p277_0392.png,treino,nao_covid,277,Pneumonia/Viral/Varicella,PA,M,33.0,22.0,,covid-chestxray-dataset/images/000010-2.png,c1a249aad013b4095b5b76f3fc20ce2e
+treino/nao_covid/p278_0393.png,treino,nao_covid,278,Pneumonia/Bacterial,PA,M,51.0,3.0,,covid-chestxray-dataset/images/000001-9-a.jpg,dcca183d46d1a7a532d0679a96fce267
+treino/nao_covid/p278_0394.png,treino,nao_covid,278,Pneumonia/Bacterial,PA,M,51.0,13.0,,covid-chestxray-dataset/images/000002-11-a.jpg,0d838d9e6f53ebfc298d1596154f86dc
+treino/nao_covid/p279_0395.png,treino,nao_covid,279,Pneumonia,AP Supine,F,61.0,3.0,,covid-chestxray-dataset/images/000001-3.png,29156c07f35db3fa2eda96f5b33e7371
+treino/nao_covid/p279_0396.png,treino,nao_covid,279,Pneumonia,AP Supine,F,61.0,,,covid-chestxray-dataset/images/000002-4.png,82df40a8e577dae03fea660389ae54fa
+treino/nao_covid/p279_0397.png,treino,nao_covid,279,Pneumonia,AP Supine,F,61.0,,,covid-chestxray-dataset/images/000003-4.png,1d5100cbab709270aae0385e677ed7b1
+treino/nao_covid/p279_0398.png,treino,nao_covid,279,Pneumonia,AP Supine,F,61.0,,,covid-chestxray-dataset/images/000004-3.png,d1c1a0b2c1e8b5278babe5e5bcd9f9ed
+treino/nao_covid/p281_0399.png,treino,nao_covid,281,Pneumonia,PA,F,71.0,14.0,,covid-chestxray-dataset/images/000001-12.jpg,5ac32102a7d8eb5cb7e8b6e26d3037f4
+treino/nao_covid/p282_0400.png,treino,nao_covid,282,Pneumonia/Bacterial/Mycoplasma,PA,M,46.0,0.0,,covid-chestxray-dataset/images/000001.jpg,13429a826a8645ef069f731e395c7fa9
+treino/nao_covid/p282_0401.png,treino,nao_covid,282,Pneumonia/Bacterial/Mycoplasma,PA,M,46.0,30.0,,covid-chestxray-dataset/images/000008-8.jpg,2197f1948856b7b7dc598f7881d17280
+treino/nao_covid/p282_0402.png,treino,nao_covid,282,Pneumonia/Bacterial/Mycoplasma,PA,M,46.0,90.0,,covid-chestxray-dataset/images/000016.jpg,77011659237484b8a2665b241247b6a9
+treino/nao_covid/p282_0403.png,treino,nao_covid,282,Pneumonia/Bacterial/Mycoplasma,PA,M,46.0,120.0,,covid-chestxray-dataset/images/000024-1.jpg,676193150cc725511f1caff467489d72
+treino/nao_covid/p283_0404.png,treino,nao_covid,283,Pneumonia/Lipoid,PA,M,76.0,0.0,,covid-chestxray-dataset/images/000001-17.jpg,9815e080cd397df4cf1645197646a65d
+treino/nao_covid/p283_0405.png,treino,nao_covid,283,Pneumonia/Lipoid,PA,M,76.0,7.0,,covid-chestxray-dataset/images/000002-19-a.jpg,11e1dade83be8dc6b6864768171878d9
+val/nao_covid/p284_0406.png,val,nao_covid,284,Pneumonia/Bacterial/Klebsiella,PA,M,52.0,8.0,,covid-chestxray-dataset/images/000001-19.jpg,4d34f051c0f3ea1acf2301959b17cc57
+val/nao_covid/p284_0407.png,val,nao_covid,284,Pneumonia/Bacterial/Klebsiella,PA,M,52.0,22.0,,covid-chestxray-dataset/images/000006-12.jpg,98ace1292d5ffaf1ed213b4857f6d61b
+val/nao_covid/p284_0408.png,val,nao_covid,284,Pneumonia/Bacterial/Klebsiella,PA,M,52.0,38.0,,covid-chestxray-dataset/images/000010-5.jpg,4d3577292acce59395596a76500f6eee
+val/nao_covid/p284_0409.png,val,nao_covid,284,Pneumonia/Bacterial/Klebsiella,PA,M,52.0,60.0,,covid-chestxray-dataset/images/000011-6.jpg,ddd78b632cf6b9493ca9df1e1b6e8379
+val/nao_covid/p284_0410.png,val,nao_covid,284,Pneumonia/Bacterial/Klebsiella,PA,M,52.0,98.0,,covid-chestxray-dataset/images/000012-3.jpg,1aaf93a1246afefa66e92c71bc29bbc4
+treino/nao_covid/p286_0411.png,treino,nao_covid,286,Pneumonia/Viral/Influenza,PA,M,52.0,3.0,,covid-chestxray-dataset/images/000001-6.png,cf244dfc091501af203042800302e7e3
+teste/covid/p288_0412.png,teste,covid,288,Pneumonia/Viral/COVID-19,AP Supine,M,61.0,7.0,Y,covid-chestxray-dataset/images/nejmoa2001017_f1-a.png,6295921fe62dbd27a23ad15bec744681
+teste/covid/p288_0413.png,teste,covid,288,Pneumonia/Viral/COVID-19,AP Supine,M,61.0,9.0,Y,covid-chestxray-dataset/images/nejmoa2001017_f1-b.png,b5d8ca56be5723acc96b5df6aa9fbe0c
+treino/covid/p289_0414.png,treino,covid,289,Pneumonia/Viral/COVID-19,AP,,,1.0,Unclear,covid-chestxray-dataset/images/68_2020_1364_Fig1_HTML-a.png,10b52bfa002cfe852bfbbcc11e2b25d7
+treino/covid/p289_0415.png,treino,covid,289,Pneumonia/Viral/COVID-19,AP,,,3.0,Unclear,covid-chestxray-dataset/images/68_2020_1364_Fig1_HTML-b.png,749e3e885ebc37a2e8505b7efb5c4eab
+treino/covid/p289_0416.png,treino,covid,289,Pneumonia/Viral/COVID-19,AP,,,5.0,Unclear,covid-chestxray-dataset/images/68_2020_1364_Fig1_HTML-c.png,f3a07b4bcc53ef8787079b1cdff4959b
+treino/covid/p290_0417.png,treino,covid,290,Pneumonia/Viral/COVID-19,AP Supine,F,63.0,0.0,Y,covid-chestxray-dataset/images/270_2020_2470_Fig1_HTML-a.png,7610ec58abba3cfa7e2d5c33e297bd94
+treino/covid/p290_0418.png,treino,covid,290,Pneumonia/Viral/COVID-19,AP,F,63.0,1.0,Y,covid-chestxray-dataset/images/270_2020_2470_Fig1_HTML-b.png,7840f507210c2469c787c35794a62f1d
+treino/covid/p291_0419.png,treino,covid,291,Pneumonia/Viral/COVID-19,AP,F,61.0,0.0,Y,covid-chestxray-dataset/images/296_2020_4584_Fig2_HTML-a.png,48b666f9c3f3bab8e4c286d739c69654
+treino/covid/p291_0420.png,treino,covid,291,Pneumonia/Viral/COVID-19,AP,F,61.0,3.0,Y,covid-chestxray-dataset/images/296_2020_4584_Fig2_HTML-b.png,e30c8270991607be8e7582eacd2e8b14
+treino/covid/p291_0421.png,treino,covid,291,Pneumonia/Viral/COVID-19,AP,F,61.0,10.0,Y,covid-chestxray-dataset/images/296_2020_4584_Fig2_HTML-c.png,c691bf5e5085d8935236d373a169d62e
+treino/covid/p292_0422.png,treino,covid,292,Pneumonia/Viral/COVID-19,AP Supine,F,54.0,,Y,covid-chestxray-dataset/images/701_2020_4374_Fig2_HTML.png,fc2a537db481d910838afbf90bb4a40a
+treino/covid/p293_0423.png,treino,covid,293,Pneumonia/Viral/COVID-19,AP Supine,,55.0,,Y,covid-chestxray-dataset/images/nejmoa2004500_f1-a.png,c48e1d5e8c89989f560a7f694542ce5a
+treino/covid/p293_0424.png,treino,covid,293,Pneumonia/Viral/COVID-19,AP Supine,,55.0,,Y,covid-chestxray-dataset/images/nejmoa2004500_f1-b.png,1adee46500064a14ad15cba4b3166be1
+treino/covid/p294_0425.png,treino,covid,294,Pneumonia/Viral/COVID-19,AP,M,72.0,0.0,Y,covid-chestxray-dataset/images/11547_2020_1200_Fig3_HTML-a.png,19e2061192f0fbe67b2d6f387834c977
+treino/covid/p294_0426.png,treino,covid,294,Pneumonia/Viral/COVID-19,AP,M,72.0,4.0,Y,covid-chestxray-dataset/images/11547_2020_1200_Fig3_HTML-b.png,00637e61995d11589868fdeac9f2ff45
+treino/covid/p294_0427.png,treino,covid,294,Pneumonia/Viral/COVID-19,AP Supine,M,72.0,5.0,Y,covid-chestxray-dataset/images/11547_2020_1200_Fig3_HTML-c.png,a46d7dfb05c3e9e7e8dacc712acb08d8
+treino/covid/p295_0428.png,treino,covid,295,Pneumonia/Viral/COVID-19,AP Supine,,,,Y,covid-chestxray-dataset/images/11547_2020_1200_Fig2_HTML-a.png,71481d7b8f47ae9c98e1ae820bbc43ee
+treino/covid/p296_0429.png,treino,covid,296,Pneumonia/Viral/COVID-19,AP Supine,,,,Y,covid-chestxray-dataset/images/11547_2020_1200_Fig2_HTML-b.png,fd26dfc6a525f6d5d61968edfa4ea954
+teste/covid/p297_0430.png,teste,covid,297,Pneumonia/Viral/COVID-19,AP,M,73.0,,Y,covid-chestxray-dataset/images/11547_2020_1202_Fig1_HTML-a.png,20a0b5a319b71cc87ca5b6c9fc253971
+treino/covid/p298_0431.png,treino,covid,298,Pneumonia/Viral/COVID-19,AP Supine,F,74.0,,Y,covid-chestxray-dataset/images/11547_2020_1202_Fig1_HTML-b.png,324d1aa342b41d2565e190f50dfce80f
+treino/covid/p299_0432.png,treino,covid,299,Pneumonia/Viral/COVID-19,AP Supine,M,73.0,0.0,Unclear,covid-chestxray-dataset/images/11547_2020_1203_Fig1_HTML-a.png,1e473150df7b3353d78bd7afbed2fe93
+treino/covid/p299_0433.png,treino,covid,299,Pneumonia/Viral/COVID-19,AP Supine,M,73.0,2.0,Unclear,covid-chestxray-dataset/images/11547_2020_1203_Fig1_HTML-b.png,a574c016b4ac42e1b94e44a4fb83dd67
+treino/covid/p299_0434.png,treino,covid,299,Pneumonia/Viral/COVID-19,AP,M,73.0,3.0,Unclear,covid-chestxray-dataset/images/11547_2020_1203_Fig1_HTML-c.png,146f00d8216af46715a9c6bd02cbe5bf
+treino/covid/p299_0435.png,treino,covid,299,Pneumonia/Viral/COVID-19,AP Supine,M,73.0,6.0,Unclear,covid-chestxray-dataset/images/11547_2020_1203_Fig1_HTML-d.png,efcd6faf4b3e2e03810b0078b8a6178e
+treino/covid/p300_0436.png,treino,covid,300,Pneumonia/Viral/COVID-19,AP Supine,M,27.0,0.0,Unclear,covid-chestxray-dataset/images/11547_2020_1203_Fig2_HTML-a.png,9d31f87b1962b12790396f22f1e1e35f
+treino/covid/p300_0437.png,treino,covid,300,Pneumonia/Viral/COVID-19,AP Supine,M,27.0,3.0,Unclear,covid-chestxray-dataset/images/11547_2020_1203_Fig2_HTML-b.png,b879952c95623d8cfb27831062fe2244
+treino/covid/p300_0438.png,treino,covid,300,Pneumonia/Viral/COVID-19,AP Supine,M,27.0,3.0,Unclear,covid-chestxray-dataset/images/11547_2020_1203_Fig2_HTML-c.png,85787f455a5fc3b6037018d95dcf6ce4
+treino/covid/p300_0439.png,treino,covid,300,Pneumonia/Viral/COVID-19,AP Supine,M,27.0,4.0,Unclear,covid-chestxray-dataset/images/11547_2020_1203_Fig2_HTML-d.png,946c57fcfdd7cbe98b47e0d56e56c1c3
+val/covid/p301_0440.png,val,covid,301,Pneumonia/Viral/COVID-19,AP Supine,M,62.0,0.0,Y,covid-chestxray-dataset/images/1-s2.0-S0735675720302746-gr1_lrg.jpg,8b8a46c3c1e68b5a5e09192191514694
+teste/covid/p302_0441.png,teste,covid,302,Pneumonia/Viral/COVID-19,AP Supine,F,35.0,,Y,covid-chestxray-dataset/images/1-s2.0-S0196070920301691-gr3_lrg.jpg,5a50083de470c80bc56426c30cce5e2a
+treino/covid/p303_0442.png,treino,covid,303,Pneumonia/Viral/COVID-19,PA,M,74.0,7.0,Y,covid-chestxray-dataset/images/10.1016-slash-j.anl.2020.04.002-a.png,6cba69f5acfd4b845cd77911bc8b59cc
+treino/covid/p303_0443.png,treino,covid,303,Pneumonia/Viral/COVID-19,AP,M,74.0,11.0,Y,covid-chestxray-dataset/images/10.1016-slash-j.anl.2020.04.002-b.png,f4fcd612bb9b524e7adc6f010f17d009
+treino/covid/p303_0444.png,treino,covid,303,Pneumonia/Viral/COVID-19,AP,M,74.0,28.0,Y,covid-chestxray-dataset/images/10.1016-slash-j.anl.2020.04.002-c.png,0fdfcaa169fc163ff9c276c558400295
+treino/covid/p304_0445.png,treino,covid,304,Pneumonia/Viral/COVID-19,AP Supine,F,83.0,,Y,covid-chestxray-dataset/images/1-s2.0-S0889159120306851-gr2b_lrg.jpg,129acb4b3921ccf17421dfcc859d8b29
+treino/covid/p305_0446.png,treino,covid,305,Pneumonia/Viral/COVID-19,AP,M,66.0,0.0,Y,covid-chestxray-dataset/images/10.1016-slash-j.cardfail.2020.04.007-a.png,53d13405f7bb631951a4c5ef804667e1
+treino/covid/p305_0447.png,treino,covid,305,Pneumonia/Viral/COVID-19,AP,M,66.0,13.0,Y,covid-chestxray-dataset/images/10.1016-slash-j.cardfail.2020.04.007-b.png,e05c4c876e5c100e6cfc0e66475f6aaa
+treino/covid/p306_0448.png,treino,covid,306,Pneumonia/Viral/COVID-19,AP Supine,M,40.0,2.0,Y,covid-chestxray-dataset/images/10.1016-slash-j.chest.2020.04.024.png,b9f693bcf180f41e86abce079c83fd08
+treino/covid/p307_0449.png,treino,covid,307,Pneumonia/Viral/COVID-19,AP,M,66.0,0.0,Y,covid-chestxray-dataset/images/1-s2.0-S1931312820301852-gr1_lrg-a.png,9c6b2eee3dc25a94e919dae4f043919d
+treino/covid/p308_0450.png,treino,covid,308,Pneumonia/Viral/COVID-19,AP,M,37.0,0.0,Y,covid-chestxray-dataset/images/1-s2.0-S1931312820301852-gr1_lrg-b.png,c01af483cad287f4876bfec4c10b2035
+val/covid/p309_0451.png,val,covid,309,Pneumonia/Viral/COVID-19,AP,M,38.0,0.0,Y,covid-chestxray-dataset/images/1-s2.0-S1931312820301852-gr1_lrg-c.png,12cbc79a6c7c560d8a6c12948e5be109
+treino/covid/p310_0452.png,treino,covid,310,Pneumonia/Viral/COVID-19,AP,M,71.0,0.0,Unclear,covid-chestxray-dataset/images/1-s2.0-S1521661620303314-gr1_lrg-a.png,303ac8ef03f76c514f1f14f00cb7550c
+treino/covid/p310_0453.png,treino,covid,310,Pneumonia/Viral/COVID-19,AP Supine,M,71.0,19.0,Unclear,covid-chestxray-dataset/images/1-s2.0-S1521661620303314-gr1_lrg-b.png,de08c6fbd6df65144cc721ea95e1a25a
+teste/covid/p311a_0454.png,teste,covid,311a,Pneumonia/Viral/COVID-19,PA,M,68.0,,Y,covid-chestxray-dataset/images/10.1016-slash-j.crad.2020.04.002-a.png,2ab96136c4bb6ef3b61dbdd05c0562c6
+treino/covid/p311b_0455.png,treino,covid,311b,Pneumonia/Viral/COVID-19,PA,F,39.0,,Y,covid-chestxray-dataset/images/10.1016-slash-j.crad.2020.04.002-b.png,c343ffd08078be4995df7bf29d247a3b
+treino/covid/p312_0456.png,treino,covid,312,Pneumonia/Viral/COVID-19,AP,F,59.0,0.0,Y,covid-chestxray-dataset/images/10.1016-slash-j.healun.2020.04.004.jpg,e4dcb6c9a0f60e7542be52c7648b6807
+val/covid/p313a_0457.png,val,covid,313a,Pneumonia/Viral/COVID-19,AP Supine,M,71.0,0.0,Y,covid-chestxray-dataset/images/10.1016-slash-j.hrcr.2020.04.015-a.png,ced444602e190360291db118177f47e8
+val/covid/p313a_0458.png,val,covid,313a,Pneumonia/Viral/COVID-19,AP Supine,M,71.0,,Y,covid-chestxray-dataset/images/10.1016-slash-j.hrcr.2020.04.015-b.png,485e0bbd9bba004b2db58129af62e290
+treino/nao_covid/p313b_0459.png,treino,nao_covid,313b,No Finding,AP,M,75.0,-2.0,Unclear,covid-chestxray-dataset/images/10.1016-slash-j.hrcr.2020.04.015-fig3-a.png,49759d1ca7a2cca86116566ec24356d9
+treino/covid/p313b_0460.png,treino,covid,313b,Pneumonia/Viral/COVID-19,AP Supine,M,75.0,0.0,Unclear,covid-chestxray-dataset/images/10.1016-slash-j.hrcr.2020.04.015-fig3-b.png,ba055ae35fa2597bad3ed50b832d01a7
+treino/covid/p314_0461.png,treino,covid,314,Pneumonia/Viral/COVID-19,AP Supine,M,21.0,0.0,Y,covid-chestxray-dataset/images/1-s2.0-S2214250920300706-gr1_lrg.jpg,e2ef0a04be693c6f4d579b82ca74dc7a
+treino/covid/p314_0462.png,treino,covid,314,Pneumonia/Viral/COVID-19,AP,M,21.0,3.0,Y,covid-chestxray-dataset/images/1-s2.0-S2214250920300706-gr2_lrg.jpg,d7b3c06122c1469d80880cc27b543f42
+treino/covid/p314_0463.png,treino,covid,314,Pneumonia/Viral/COVID-19,AP,M,21.0,,Y,covid-chestxray-dataset/images/1-s2.0-S2214250920300706-gr5_lrg.jpg,cc9b1bd7ec7d7163fb42ceed0543bd84
+teste/covid/p315_0464.png,teste,covid,315,Pneumonia/Viral/COVID-19,PA,F,78.0,0.0,Y,covid-chestxray-dataset/images/1-s2.0-S2214250920300834-gr1_lrg-b.png,b4f54cf36c91fc9a52d9935bae1cca42
+teste/covid/p315_0465.png,teste,covid,315,Pneumonia/Viral/COVID-19,PA,F,78.0,7.0,Y,covid-chestxray-dataset/images/1-s2.0-S2214250920300834-gr1_lrg-c.png,d299b8a49033ba8ef367e096c01a9a86
+teste/nao_covid/p315_0466.png,teste,nao_covid,315,No Finding,PA,F,78.0,15.0,Y,covid-chestxray-dataset/images/1-s2.0-S2214250920300834-gr1_lrg-d.png,945fecb7d5d73507af7695baf83f08b0
+val/covid/p316_0467.png,val,covid,316,Pneumonia/Viral/COVID-19,AP,M,54.0,0.0,Y,covid-chestxray-dataset/images/1-s2.0-S2213716520301168-gr1_lrg-a.png,60d68fdb114789aea3930a030eb9ff76
+val/covid/p316_0468.png,val,covid,316,Pneumonia/Viral/COVID-19,AP Supine,M,54.0,4.0,Y,covid-chestxray-dataset/images/1-s2.0-S2213716520301168-gr1_lrg-b.png,4b788df3c5a9bfce7a2e699846020f03
+val/nao_covid/p316_0469.png,val,nao_covid,316,No Finding,AP Supine,M,54.0,7.0,Y,covid-chestxray-dataset/images/1-s2.0-S2213716520301168-gr1_lrg-c.png,b6a75456fc852bc81180841cfb4fc1d8
+teste/covid/p317_0470.png,teste,covid,317,Pneumonia/Viral/COVID-19,AP,F,64.0,0.0,Y,covid-chestxray-dataset/images/10.1016-slash-j.jhin.2020.03.036.png,0f2f660517184f51198ef2281cd06092
+treino/nao_covid/p318_0471.png,treino,nao_covid,318,No Finding,AP Supine,M,45.0,1.0,Y,covid-chestxray-dataset/images/1-s2.0-S1341321X20301124-gr3_lrg-a.png,56dbd3f05252aea5827f49956328c959
+treino/nao_covid/p318_0472.png,treino,nao_covid,318,No Finding,AP Supine,M,45.0,2.0,Y,covid-chestxray-dataset/images/1-s2.0-S1341321X20301124-gr3_lrg-b.png,e402ab37e99435d1bbf9421f04a005c9
+treino/covid/p318_0473.png,treino,covid,318,Pneumonia/Viral/COVID-19,AP Supine,M,45.0,7.0,Y,covid-chestxray-dataset/images/1-s2.0-S1341321X20301124-gr3_lrg-c.png,1d5fd0ab74f08726d6a6db973d08a23f
+treino/covid/p318_0474.png,treino,covid,318,Pneumonia/Viral/COVID-19,AP Supine,M,45.0,12.0,Y,covid-chestxray-dataset/images/1-s2.0-S1341321X20301124-gr3_lrg-d.png,660e9ee1abcb0a93b9c68272bcc0a091
+treino/covid/p318_0475.png,treino,covid,318,Pneumonia/Viral/COVID-19,AP Supine,M,45.0,17.0,Y,covid-chestxray-dataset/images/1-s2.0-S1341321X20301124-gr3_lrg-e.png,61c14d8dd7eb044ee682b2de4a1d471b
+treino/covid/p319a_0476.png,treino,covid,319a,Pneumonia/Viral/COVID-19,AP,F,74.0,6.0,Y,covid-chestxray-dataset/images/1-s2.0-S1684118220300372-gr1_lrg-a.png,f3e8f80a0a3950f69d7c63ead642ab42
+treino/covid/p319b_0477.png,treino,covid,319b,Pneumonia/Viral/COVID-19,AP,F,73.0,6.0,Y,covid-chestxray-dataset/images/1-s2.0-S1684118220300372-gr1_lrg-b.png,bc02ae1d8dbe158dd4c5cc1b6e9ff025
+treino/covid/p320_0478.png,treino,covid,320,Pneumonia/Viral/COVID-19,AP,F,67.0,0.0,Y,covid-chestxray-dataset/images/1-s2.0-S0085253820303616-gr1_lrg-a.png,dc5645266965fe32c23aeecd810803a5
+treino/covid/p320_0479.png,treino,covid,320,Pneumonia/Viral/COVID-19,AP,F,67.0,8.0,Y,covid-chestxray-dataset/images/1-s2.0-S0085253820303616-gr1_lrg-b.png,79f2f82ea8eb4f4f6d7d38754bea4adc
+teste/covid/p321_0480.png,teste,covid,321,Pneumonia/Viral/COVID-19,AP,,75.0,0.0,Y,covid-chestxray-dataset/images/1-s2.0-S2387020620301959-gr4_lrg-a.png,d049096adb7f26ff8b2222cf88518e9c
+teste/covid/p321_0481.png,teste,covid,321,Pneumonia/Viral/COVID-19,PA,,75.0,4.0,Y,covid-chestxray-dataset/images/1-s2.0-S2387020620301959-gr4_lrg-b.png,c8bc7280aa569a726a979c367c80e398
+teste/covid/p322_0482.png,teste,covid,322,Pneumonia/Viral/COVID-19,PA,,75.0,6.0,Y,covid-chestxray-dataset/images/1-s2.0-S2387020620301959-gr4_lrg-c.png,070769b91a2fc4b4dec3131a8aa33135
+treino/covid/p323_0483.png,treino,covid,323,Pneumonia/Viral/COVID-19,AP Supine,M,72.0,,Y,covid-chestxray-dataset/images/1-s2.0-S2531043720300921-gr1.png,09c495f44b44136a9cb867ba034ce0ff
+treino/covid/p324a_0484.png,treino,covid,324a,Pneumonia/Viral/COVID-19,AP,F,69.0,0.0,Y,covid-chestxray-dataset/images/fx1_lrg.jpg,8506bc5be742a69d7f99e8f91c83a7db
+treino/covid/p324b_0485.png,treino,covid,324b,Pneumonia/Viral/COVID-19,AP,F,93.0,0.0,Y,covid-chestxray-dataset/images/gr2_lrg-a.png,8ad325ed7b6d41ff0075edcb4b30b816
+treino/covid/p324b_0486.png,treino,covid,324b,Pneumonia/Viral/COVID-19,AP,F,93.0,5.0,Y,covid-chestxray-dataset/images/gr2_lrg-b.png,c67d30357eddff9e414cc9c5ab91bbfb
+treino/covid/p324b_0487.png,treino,covid,324b,Pneumonia/Viral/COVID-19,AP,F,93.0,7.0,Y,covid-chestxray-dataset/images/gr2_lrg-c.png,71b90605c775e3a70c1116104118480a
+val/nao_covid/p325_0488.png,val,nao_covid,325,No Finding,AP,F,78.0,,Y,covid-chestxray-dataset/images/1-s2.0-S1059131120301151-gr2-e.png,7e5254cba8aec7c3492e79c05d7c75f2
+val/covid/p325_0489.png,val,covid,325,Pneumonia/Viral/COVID-19,AP,F,78.0,,Y,covid-chestxray-dataset/images/1-s2.0-S1059131120301151-gr2-f.png,3e105dbb131573e991cac605013227ba
+treino/covid/p326a_0490.png,treino,covid,326a,Pneumonia/Viral/COVID-19,PA,M,81.0,,Y,covid-chestxray-dataset/images/41379_2020_536_Fig2_HTML-c1.png,3dd1e6e1ee49ec6a201e85bae5d5db67
+treino/covid/p326a_0491.png,treino,covid,326a,Pneumonia/Viral/COVID-19,AP,M,81.0,,Y,covid-chestxray-dataset/images/41379_2020_536_Fig2_HTML-c2.png,461375e82a685cee0322724a36f1f36a
+teste/covid/p326b_0492.png,teste,covid,326b,Pneumonia/Viral/COVID-19,AP,M,94.0,3.0,Y,covid-chestxray-dataset/images/afaa068f1.png,2297803420a055b37d02b4b38235ec40
+val/covid/p329_0493.png,val,covid,329,Pneumonia/Viral/COVID-19,PA,M,34.0,6.0,Y,covid-chestxray-dataset/images/12941_2020_358_Fig1_HTML.jpg,cb674a00eaefeb12af57a6e7a3e2b06e
+treino/covid/p330_0494.png,treino,covid,330,Pneumonia/Viral/COVID-19,PA,M,51.0,7.0,Unclear,covid-chestxray-dataset/images/40779_2020_233_Fig2_HTML-a.png,5d4751311044f66e6906523971e33c1a
+treino/covid/p331a_0495.png,treino,covid,331a,Pneumonia/Viral/COVID-19,PA,F,39.0,7.0,Y,covid-chestxray-dataset/images/41182_2020_203_Fig3_HTML.jpg,bff0602d0e4bed7c0dba85175d38f135
+treino/covid/p331b_0496.png,treino,covid,331b,Pneumonia/Viral/COVID-19,PA,M,44.0,10.0,Y,covid-chestxray-dataset/images/41182_2020_203_Fig4_HTML.jpg,a804aaa62ab16e2e786d16982ea17048
+treino/covid/p331b_0497.png,treino,covid,331b,Pneumonia/Viral/COVID-19,PA,M,44.0,13.0,Y,covid-chestxray-dataset/images/41182_2020_203_Fig5_HTML.jpg,7f363b4892304facca1c37e03957a3c2
+treino/covid/p332_0498.png,treino,covid,332,Pneumonia/Viral/COVID-19,AP Supine,F,56.0,0.0,Y,covid-chestxray-dataset/images/tpmd200203f2-a.png,3159cd4bf47bd61a2a65a299bdfbf015
+treino/covid/p332_0499.png,treino,covid,332,Pneumonia/Viral/COVID-19,PA,F,56.0,6.0,Y,covid-chestxray-dataset/images/tpmd200203f2-b.png,90dbb761ea61aa2cc579a6ecbbed8440
+treino/covid/p332_0500.png,treino,covid,332,Pneumonia/Viral/COVID-19,PA,F,56.0,12.0,Y,covid-chestxray-dataset/images/tpmd200203f2-c.png,657ce8088bc8d12c0c3be7796f7e7756
+val/covid/p333_0501.png,val,covid,333,Pneumonia/Viral/COVID-19,PA,F,50.0,7.0,Y,covid-chestxray-dataset/images/BMJ-37-163-g1.jpg,ee262ce2f44d9beb6bdbb7b97ceb239a
+treino/covid/p334_0502.png,treino,covid,334,Pneumonia/Viral/COVID-19,PA,M,52.0,,Unclear,covid-chestxray-dataset/images/thnov10p5641g006-c.png,40c7f15d77ef113cdd4ccb2435846fa9
+treino/covid/p335_0503.png,treino,covid,335,Pneumonia/Viral/COVID-19,AP Supine,M,74.0,7.0,Y,covid-chestxray-dataset/images/lightbox_78f27a80685411ea93cde791fb7cd172-CXR.png,cfa42b72249ba36525eca24126addcaf
+treino/covid/p336_0504.png,treino,covid,336,Pneumonia/Viral/COVID-19,PA,M,49.0,0.0,Y,covid-chestxray-dataset/images/article_river_e4d185c06e3511eaa2321d8ab357a1de-c1mn.png,3aaab5bfe5451cd40217e3335511c4b4
+treino/covid/p337_0505.png,treino,covid,337,Pneumonia/Viral/COVID-19,AP,M,80.0,0.0,Y,covid-chestxray-dataset/images/article_river_c79329e06dff11eab69c95940c7c0d00-CXR-D1-COVID19.png,1e6949c6b26e14be6d2c8051c96f3148
+treino/covid/p337_0506.png,treino,covid,337,Pneumonia/Viral/COVID-19,AP,M,80.0,2.0,Y,covid-chestxray-dataset/images/article_river_de7471906e0011eabe5f9363acaf45c4-covid-cxr-2.png,a603ccfc526ebede6ce9e8437308e562
+treino/covid/p338_0507.png,treino,covid,338,Pneumonia/Viral/COVID-19,AP Supine,F,61.0,7.0,Unclear,covid-chestxray-dataset/images/article_river_1a00a3c07ea311eab70491c6fb93d336-figure-2.png,a06ea97b76072902e72099b5058ffee4
+treino/covid/p338_0508.png,treino,covid,338,Pneumonia/Viral/COVID-19,AP Supine,F,61.0,7.0,Unclear,covid-chestxray-dataset/images/article_river_2a361d607ea311ea95dbcf0c95d13492-figure-4.png,3648f396e3daae44c4daedeefd3d4bec
+teste/nao_covid/p339_0509.png,teste,nao_covid,339,Pneumonia,PA,F,64.0,30.0,,covid-chestxray-dataset/images/000001-24.jpg,872d8444634916ed6f1401bcb0444f1c
+teste/nao_covid/p339_0510.png,teste,nao_covid,339,Pneumonia,PA,F,64.0,210.0,,covid-chestxray-dataset/images/000006-17.jpg,932852f84bb5c4c1cd4594cc0e964315
+teste/nao_covid/p339_0511.png,teste,nao_covid,339,Pneumonia,PA,F,64.0,240.0,,covid-chestxray-dataset/images/000007-15.jpg,c26102c5835b9d3447e28e853da192ae
+treino/nao_covid/p340_0512.png,treino,nao_covid,340,Pneumonia/Bacterial/Legionella,PA,M,80.0,7.0,,covid-chestxray-dataset/images/000001-27.jpg,17201ea5dc7e7f0dc84dc42f1e8867e0
+treino/covid/p341_0513.png,treino,covid,341,Pneumonia/Viral/COVID-19,PA,F,49.0,7.0,Y,covid-chestxray-dataset/images/covid-19-caso-82-1-8.png,41b0a2263311c467d74cd2aeac4f4abf
+val/covid/p342_0514.png,val,covid,342,Pneumonia/Viral/COVID-19,AP,F,47.0,7.0,Y,covid-chestxray-dataset/images/covid-19-caso-85-1-9.png,4e60af641d673cfdd4b51f9bb0f951b4
+val/covid/p342_0515.png,val,covid,342,Pneumonia/Viral/COVID-19,AP Supine,F,47.0,10.0,Y,covid-chestxray-dataset/images/covid-19-caso-85-4-6.png,a5c74df17ea43fe851d097d9da7280c9
+treino/covid/p343_0516.png,treino,covid,343,Pneumonia/Viral/COVID-19,AP,F,47.0,17.0,Y,covid-chestxray-dataset/images/covid-19-caso-85-5-4.png,b4f8d1787e29660bed509f5d3600e66c
+treino/covid/p344_0517.png,treino,covid,344,Pneumonia/Viral/COVID-19,AP,M,78.0,3.0,Y,covid-chestxray-dataset/images/covid-19-caso-86-Rx-torace-1.jpg,702c9059e3977d719bea03e980d50613
+treino/covid/p344_0518.png,treino,covid,344,Pneumonia/Viral/COVID-19,AP Supine,M,78.0,6.0,Y,covid-chestxray-dataset/images/covid-19-caso-86-RX-Torace-2.jpg,d9634880ba208007cdc5cb4875e83fdc
+treino/covid/p345_0519.png,treino,covid,345,Pneumonia/Viral/COVID-19,PA,F,78.0,3.0,Y,covid-chestxray-dataset/images/covid-19-caso-91-1-12.png,c0e6a0fed97c7482615c0242597186c7
+treino/covid/p346_0520.png,treino,covid,346,Pneumonia/Viral/COVID-19,PA,F,64.0,7.0,Unclear,covid-chestxray-dataset/images/covid-19-caso-94-1-14.png,d7c7b62c12056b37d4b74bb46207b7fb
+treino/covid/p347_0521.png,treino,covid,347,Pneumonia/Viral/COVID-19,PA,F,39.0,3.0,Y,covid-chestxray-dataset/images/covid-19-caso-95-1-15.png,bc9f11718c6ba35606949bd0cf0b3c77
+treino/covid/p347_0522.png,treino,covid,347,Pneumonia/Viral/COVID-19,PA,F,39.0,13.0,Y,covid-chestxray-dataset/images/covid-19-caso-95-3-14.png,946e784e6ceeda872440369d4de3ab05
+treino/covid/p348_0523.png,treino,covid,348,Pneumonia/Viral/COVID-19,AP Supine,M,75.0,3.0,Y,covid-chestxray-dataset/images/covid-19-caso-99-1-19.png,36b8bb37f64afda8648c758e8a7c1d5d
+teste/covid/p349_0524.png,teste,covid,349,Pneumonia/Viral/COVID-19,AP Supine,M,57.0,7.0,Y,covid-chestxray-dataset/images/covid-19-caso-111-1-21.png,12d72db50b086b7f712929f2739beb30
+treino/covid/p350a_0525.png,treino,covid,350a,Pneumonia/Viral/COVID-19,AP,M,30.0,7.0,Y,covid-chestxray-dataset/images/08ed451c576ee00935ee178ec85c57_jumbo-1.jpeg,6d5c67ae1fbd398c65511e859727295c
+treino/covid/p350a_0526.png,treino,covid,350a,Pneumonia/Viral/COVID-19,AP,M,30.0,15.0,Y,covid-chestxray-dataset/images/e73d6e89fcd781b8afd159cf533358_jumbo-1.jpeg,bce00f7080ac517c53932b1e9b612e0d
+teste/covid/p350b_0527.png,teste,covid,350b,Pneumonia/Viral/COVID-19,PA,M,30.0,4.0,Unclear,covid-chestxray-dataset/images/1141cc2b8b9cc394becce5d978b5a7_jumbo.jpeg,5f3e918dbe5dbacbb99e264a4282ee38
+treino/covid/p350c_0528.png,treino,covid,350c,Pneumonia/Viral/COVID-19,AP,M,30.0,6.0,Y,covid-chestxray-dataset/images/6770dac454c45c86bc6c2d6193b177_jumbo.jpeg,d784eb992c5d788c0d25090f89206373
+treino/nao_covid/p351_0529.png,treino,nao_covid,351,No Finding,PA,M,65.0,-120.0,Y,covid-chestxray-dataset/images/665f7ed5dcf52f235d8abed8cc200c_jumbo.jpeg,a0f31a9d4a5e29d1cb27d6b1956bbb8f
+treino/covid/p351_0530.png,treino,covid,351,Pneumonia/Viral/COVID-19,AP,M,65.0,,Y,covid-chestxray-dataset/images/071d06607edf81d70c940e043bce34_jumbo.jpeg,8a15bf0a9451296da4df44e78af1b81e
+teste/covid/p352_0531.png,teste,covid,352,Pneumonia/Viral/COVID-19,AP Supine,F,80.0,,Y,covid-chestxray-dataset/images/0a6c60063b4bae4de001caaba306d1_jumbo.jpeg,e13c6de8b86b5945a0d23a74de6e08cf
+treino/covid/p353_0532.png,treino,covid,353,Pneumonia/Viral/COVID-19,AP Supine,M,40.0,,Y,covid-chestxray-dataset/images/5ed7d0109672bdd3d58a7db7841f6a_jumbo.jpeg,9b55d04105451343b2a5be6b8ee2a9cd
+treino/covid/p354_0533.png,treino,covid,354,Pneumonia/Viral/COVID-19,AP Supine,M,25.0,,Unclear,covid-chestxray-dataset/images/fedd6c94d5dbd12d88c81a1020a3e4_jumbo.jpeg,87c6751877cf58254df18c50281234cc
+treino/covid/p355_0534.png,treino,covid,355,Pneumonia/Viral/COVID-19,PA,M,40.0,,Y,covid-chestxray-dataset/images/14d81f378173b86cc53f21d2d67040_jumbo.jpeg,6041d5f61bd23a9b3878c9b63b890633
+treino/covid/p356_0535.png,treino,covid,356,Pneumonia/Viral/COVID-19,AP Supine,M,55.0,7.0,Unclear,covid-chestxray-dataset/images/3eaf15de91d4ff55e6fb0e04cadb81_jumbo.jpeg,de52a3420ece0ecc9c7a787b5ab68f83
+teste/covid/p357_0536.png,teste,covid,357,Pneumonia/Viral/COVID-19,AP Supine,M,80.0,-7.0,Y,covid-chestxray-dataset/images/a1fec23b293dfe7876660cb7acce43_jumbo.jpeg,df64ead66518040003412a4f6d703f8e
+teste/covid/p357_0537.png,teste,covid,357,Pneumonia/Viral/COVID-19,AP Supine,M,80.0,1.0,Y,covid-chestxray-dataset/images/78b60346d1b3bce85353b6dc462d75_jumbo.jpeg,96f56ae669c2bc9616667ea61e34724a
+teste/covid/p357_0538.png,teste,covid,357,Pneumonia/Viral/COVID-19,AP Supine,M,80.0,3.0,Y,covid-chestxray-dataset/images/c17cdd3972b233b97770bb57f7bba6_jumbo.jpeg,e0719c5f69a5b51bdb95a9a9c6ddc362
+teste/covid/p357_0539.png,teste,covid,357,Pneumonia/Viral/COVID-19,AP Supine,M,80.0,6.0,Y,covid-chestxray-dataset/images/f44373474437c99b2740062c914438_jumbo.jpeg,4614fd7ed7c928830988ab655750795c
+treino/covid/p358_0540.png,treino,covid,358,Pneumonia/Viral/COVID-19,PA,F,25.0,0.0,Y,covid-chestxray-dataset/images/b0f1684d1ee90dc09deef015e29dae_jumbo.jpeg,0f7cdfa8af2152034d31150fbe7a3cb8
+treino/covid/p359_0541.png,treino,covid,359,Pneumonia/Viral/COVID-19,AP,M,50.0,,Unclear,covid-chestxray-dataset/images/3b66f98f30636b2e1fb42c1d0f18a8_jumbo.jpeg,4d17c891db70d90939e7379de825c3b8
+treino/covid/p359_0542.png,treino,covid,359,Pneumonia/Viral/COVID-19,AP,M,50.0,,Unclear,covid-chestxray-dataset/images/50e51fcefaa760d0757eeae6eb0858_jumbo.jpeg,ae028f6d5a791d2649c1a4b17bc7dbbc
+treino/covid/p359_0543.png,treino,covid,359,Pneumonia/Viral/COVID-19,AP,M,50.0,,Unclear,covid-chestxray-dataset/images/8eda8be6369c87e0899f6d1642e97b_jumbo.jpeg,7400c00f68da67b339983bdee819eea6
+treino/covid/p359_0544.png,treino,covid,359,Pneumonia/Viral/COVID-19,AP,M,50.0,,Unclear,covid-chestxray-dataset/images/2d8a60a26381b256a5a6373708950e_jumbo.jpeg,45c3e394d476f2114bb40d44222e6c1b
+treino/covid/p359_0545.png,treino,covid,359,Pneumonia/Viral/COVID-19,AP,M,50.0,,Unclear,covid-chestxray-dataset/images/2eadbbb367a0366d8c34350d083a83_jumbo.jpeg,b9b7c05009c612b615b282584b037428
+treino/covid/p360a_0546.png,treino,covid,360a,Pneumonia/Viral/COVID-19,AP,F,80.0,,Y,covid-chestxray-dataset/images/7867b1aa2d1241045c917f07a9e683_jumbo.jpeg,82e0a9e207046932adbaa84d270ae27c
+val/nao_covid/p360b_0547.png,val,nao_covid,360b,Pneumonia,PA,F,45.0,-360.0,,covid-chestxray-dataset/images/5f8aaa4e85af075412849ebf8ebb54_jumbo-1.jpg,d90de39f0b75f6fbc8df11fe78bf019e
+val/nao_covid/p360b_0548.png,val,nao_covid,360b,Pneumonia,PA,F,45.0,-270.0,,covid-chestxray-dataset/images/13cd850b02d1afe48c113a73eed882_jumbo-1.jpg,56630014f225f769d98d7986009166c6
+val/nao_covid/p360b_0549.png,val,nao_covid,360b,Pneumonia,PA,F,45.0,-180.0,,covid-chestxray-dataset/images/b50c02b92f2b98f5e1477ff759ce94_jumbo-1.jpg,4176245f56fc39cef6a5de5d7718c0c6
+val/nao_covid/p360b_0550.png,val,nao_covid,360b,Pneumonia,PA,F,45.0,-90.0,,covid-chestxray-dataset/images/94c6945194a265ae1301bec234a7e0_jumbo-1.jpg,6d2513d5a45516a83e61281cba5898d9
+val/nao_covid/p360b_0551.png,val,nao_covid,360b,Pneumonia,PA,F,45.0,0.0,,covid-chestxray-dataset/images/52a8b6bf730b648d37b37d2aa51fd3_jumbo-1.jpg,47e85c3607e5f7a3895d01154dbe4250
+treino/nao_covid/p361a_0552.png,treino,nao_covid,361a,Pneumonia,PA,M,65.0,,,covid-chestxray-dataset/images/4e1dc09c3abe03a3efb72d494ddb6f_jumbo-2.jpeg,f6c61e79e7a0fc009fc4fff4df3df1f9
+treino/nao_covid/p361b_0553.png,treino,nao_covid,361b,Pneumonia,AP,M,60.0,,,covid-chestxray-dataset/images/9a4e0141fd7681c4026b55b4e13914_jumbo-2.jpeg,e9fef89bc69fec30f0e1df2339222c97
+treino/nao_covid/p362_0554.png,treino,nao_covid,362,Pneumonia,PA,F,40.0,0.0,,covid-chestxray-dataset/images/e9cc806fc1c90195d999dc8d022d28_jumbo-2.jpeg,388f538012ddeea35e55ee16f5c4c0fd
+treino/nao_covid/p362_0555.png,treino,nao_covid,362,Pneumonia,PA,F,40.0,8.0,,covid-chestxray-dataset/images/bb25b35e1cc5cb0984ead37363db0e_jumbo-2.jpeg,8c31590de1a335119c51e64e146547e6
+treino/nao_covid/p363_0556.png,treino,nao_covid,363,Pneumonia/Bacterial/Legionella,AP,F,55.0,,,covid-chestxray-dataset/images/f6ece95b172eadba762bf3daef7441_jumbo-1.jpeg,f08ffcda5e965170d969c05ccab34a4d
+treino/nao_covid/p364_0557.png,treino,nao_covid,364,Pneumonia/Lipoid,AP,M,50.0,,,covid-chestxray-dataset/images/582f068ae16494e015cf2b2ed90388_jumbo-1.jpeg,43c9b8f1fb55c12ae78b8a644664304d
+treino/nao_covid/p364_0558.png,treino,nao_covid,364,Pneumonia,AP,M,50.0,,,covid-chestxray-dataset/images/3d4364c0e44859e86017ee1660112e_jumbo-1.jpeg,6439e74a36d2b026b8c4977a5f694cdc
+teste/nao_covid/p365_0559.png,teste,nao_covid,365,Pneumonia/Fungal/Pneumocystis,PA,M,35.0,0.0,,covid-chestxray-dataset/images/487354e56da5b0363458d0297446f0_jumbo-1.jpeg,df57b4c257adee1cab473504b549e1cd
+teste/nao_covid/p365_0560.png,teste,nao_covid,365,Pneumonia/Fungal/Pneumocystis,PA,M,35.0,1.0,,covid-chestxray-dataset/images/946b48f8564d681eb8950ea8a659e0_jumbo-1.jpeg,dc153e77cc8fdeebb71031495dc6c23d
+treino/nao_covid/p366_0561.png,treino,nao_covid,366,Pneumonia/Lipoid,PA,F,75.0,,,covid-chestxray-dataset/images/f410057190635755d60158d1595d67_jumbo-1.jpeg,9a877be2271a200e57b1d4d8e8555265
+val/nao_covid/p367_0562.png,val,nao_covid,367,Pneumonia/Viral/Varicella,PA,F,35.0,,,covid-chestxray-dataset/images/56bc74129531580d3c40b1f8ae77ab_jumbo.jpeg,18832762f0727b748c4abdb375323149
+treino/nao_covid/p368_0563.png,treino,nao_covid,368,Pneumonia,AP Supine,M,60.0,14.0,,covid-chestxray-dataset/images/d84789f9ece74ea65e7ec2c4faaaf3_jumbo.jpeg,f0b1f2a6a31209bec226081b6939aed4
+treino/nao_covid/p368_0564.png,treino,nao_covid,368,Pneumonia,AP Supine,M,60.0,56.0,,covid-chestxray-dataset/images/981f82325fcc645a78a1732ab783f1_jumbo.jpeg,48d234029dce0c6e9b58292b788db1fa
+val/nao_covid/p369_0565.png,val,nao_covid,369,Pneumonia/Fungal/Pneumocystis,PA,M,30.0,0.0,,covid-chestxray-dataset/images/26eecee1e498237cc3ea3274b79ff0_jumbo.jpg,c9257f3983b89be6860fe9ddd53f762f
+val/nao_covid/p369_0566.png,val,nao_covid,369,Pneumonia/Fungal/Pneumocystis,AP Supine,M,30.0,6.0,,covid-chestxray-dataset/images/21f0cfca1c3d5d11e9eb8f6c670f73_jumbo.jpg,f580fa2c8f88e8a44120b8cbae134bcd
+val/nao_covid/p369_0567.png,val,nao_covid,369,Pneumonia/Fungal/Pneumocystis,AP Supine,M,30.0,11.0,,covid-chestxray-dataset/images/b85b6449f7c3bfc841a973cca0ada7_jumbo.jpg,a002bf452ab613555e43bf823017a2c0
+treino/nao_covid/p370_0568.png,treino,nao_covid,370,Pneumonia,PA,F,40.0,,,covid-chestxray-dataset/images/f72b17e863d0f958b65379b3669238_jumbo.jpg,0c97fe75edf4d162a6642eff62a7efe1
+treino/nao_covid/p371_0569.png,treino,nao_covid,371,Pneumonia,PA,F,45.0,,,covid-chestxray-dataset/images/19876b357ac5c998a06d9614b6148a_jumbo.jpeg,6c9da87a32ae41601d6ff66b36c8c480
+treino/nao_covid/p372_0570.png,treino,nao_covid,372,Pneumonia,AP,M,40.0,75.0,,covid-chestxray-dataset/images/22ebbc464e16ea1217228e3c9f4935_jumbo.jpeg,268a680ce7ead3436b7e17ed5fab3d22
+treino/nao_covid/p373_0571.png,treino,nao_covid,373,Pneumonia/Bacterial/Mycoplasma,AP,F,28.0,14.0,,covid-chestxray-dataset/images/cdf5605e45874c28262c81b7ab80b3_jumbo.jpeg,4d907cbfa97c54ac1d6df78fa6e76f9e
+teste/nao_covid/p374_0572.png,teste,nao_covid,374,Pneumonia,PA,M,70.0,,,covid-chestxray-dataset/images/82cb30b7678c6da229c6dc222c39c9_jumbo.jpeg,6810bf3bd82fc8fe2ead1aa4ad7e9f20
+treino/nao_covid/p375_0573.png,treino,nao_covid,375,Pneumonia/Viral/Influenza,AP,F,60.0,,,covid-chestxray-dataset/images/84da526d0453b9b9e7896631e6b366_jumbo.jpeg,fdb99b395637521f4167e0b6bc83b6c2
+treino/nao_covid/p376_0574.png,treino,nao_covid,376,Pneumonia/Lipoid,AP,M,55.0,180.0,,covid-chestxray-dataset/images/503d2fbe68cd143b0f15749b4f816b_jumbo.jpeg,c3f89d88d7cda945a1e299060e3833c3
+val/nao_covid/p377_0575.png,val,nao_covid,377,Pneumonia,PA,M,50.0,,,covid-chestxray-dataset/images/a24181c437aca166f7aeccc62ba28a_jumbo.jpg,d5c24d23bf397562a6d125059a32e96c
+treino/nao_covid/p379_0576.png,treino,nao_covid,379,Pneumonia,PA,F,50.0,,,covid-chestxray-dataset/images/1e64990d1b40c1758a2aaa9c7f7a85_jumbo.jpeg,c51c0601549d0629a7a18cb68ecfd116
+treino/nao_covid/p379_0577.png,treino,nao_covid,379,Pneumonia,PA,F,50.0,,,covid-chestxray-dataset/images/7223b8ad031187d9a142d7f7ca02c9_jumbo.jpeg,23d4cff63185d95da0de0f1931373f52
+treino/nao_covid/p380_0578.png,treino,nao_covid,380,Pneumonia,AP,M,30.0,,,covid-chestxray-dataset/images/3392dc7d262e28423caca517f98c2e_jumbo.jpeg,f0cb06358dc9a9bf5e6ef0ca5a0edf6c
+treino/nao_covid/p380_0579.png,treino,nao_covid,380,Pneumonia,AP Supine,F,30.0,3.0,,covid-chestxray-dataset/images/ec3a480c0926ded74429df416cfb05_jumbo.jpeg,6afc84ac2c2a1c8cd39cc2746a2c5d5b
+treino/nao_covid/p381_0580.png,treino,nao_covid,381,Pneumonia/Fungal/Pneumocystis,AP,M,35.0,21.0,,covid-chestxray-dataset/images/076d9f1ab85d17bcf0f4f207891974_jumbo.jpg,24cab86c0054df5b534c51fdffc16d77
+treino/nao_covid/p382_0581.png,treino,nao_covid,382,Pneumonia,PA,F,30.0,0.0,,covid-chestxray-dataset/images/a72aeb349a63c79ed24e473c434efe_jumbo.jpg,1036cdce280ffd36599d664084e8bfdf
+treino/nao_covid/p382_0582.png,treino,nao_covid,382,Pneumonia,PA,F,30.0,90.0,,covid-chestxray-dataset/images/ba45a47c3ef5060ec39891046be7ca_jumbo.jpg,6c813e8a603ad002ce3e2a870e55d25a
+treino/nao_covid/p383_0583.png,treino,nao_covid,383,Pneumonia,PA,F,35.0,0.0,,covid-chestxray-dataset/images/6f36c4ad54047bc52b38fd8c9d1e22_jumbo.jpg,70966f2aacfa6bc42da91cd0cdf3dde7
+treino/nao_covid/p383_0584.png,treino,nao_covid,383,Pneumonia,PA,F,35.0,14.0,,covid-chestxray-dataset/images/621f53af15cf08e6e13cb6812eead9_jumbo.jpg,944f956651def08346e0bae1929fdfac
+treino/nao_covid/p393_0585.png,treino,nao_covid,393,Tuberculosis,AP,F,21.0,0.0,,covid-chestxray-dataset/images/000012.jpg,b2e6516eeb9bb4bc7fcb96707778862b
+treino/nao_covid/p394_0586.png,treino,nao_covid,394,No Finding,AP,M,47.0,5.0,,covid-chestxray-dataset/images/16755_1_1.jpg,a59a9043c8a5858a44f44278c48cf743
+treino/covid/p394_0587.png,treino,covid,394,Pneumonia/Viral/COVID-19,AP Supine,M,47.0,8.0,Y,covid-chestxray-dataset/images/16755_3_1.jpg,e68a3195f580bdf725c466ac4c0792c9
+val/nao_covid/p395_0588.png,val,nao_covid,395,Pneumonia/Viral/Influenza/H1N1,PA,M,26.0,,,covid-chestxray-dataset/images/000001-1.jpg,6c9e2c744dc1e3ee3e1bd3718c504d48
+treino/nao_covid/p396_0589.png,treino,nao_covid,396,Pneumonia/Bacterial/Legionella,AP,M,50.0,0.0,,covid-chestxray-dataset/images/000004.jpg,350aaaaa8ecdbdf8b1cb80aa2bc79de4
+treino/nao_covid/p396_0590.png,treino,nao_covid,396,Pneumonia/Bacterial/Legionella,AP,M,50.0,6.0,,covid-chestxray-dataset/images/000005.jpg,0a883ef7e751bea96bd2789734e46b58
+treino/nao_covid/p396_0591.png,treino,nao_covid,396,Pneumonia/Bacterial/Legionella,PA,M,50.0,30.0,,covid-chestxray-dataset/images/000003.jpg,f970dc11b73301232019ba0a1f15c827
+teste/nao_covid/p397_0592.png,teste,nao_covid,397,No Finding,PA,M,55.0,,,covid-chestxray-dataset/images/000001-3.jpg,0aa18b715405fe6e045f47c0ed2989ed
+teste/nao_covid/p397_0593.png,teste,nao_covid,397,Tuberculosis,PA,M,55.0,0.0,,covid-chestxray-dataset/images/000003-1.jpg,fee9b53bc7325f6aff8c742cbe97d78e
+treino/nao_covid/p398_0594.png,treino,nao_covid,398,Pneumonia/Fungal/Aspergillosis,AP Supine,F,21.0,,,covid-chestxray-dataset/images/000003-2.jpg,7a5bc3db648912b9a8af93c545559a3a
+treino/nao_covid/p399_0595.png,treino,nao_covid,399,Pneumonia/Viral/Herpes ,AP,F,62.0,1.0,,covid-chestxray-dataset/images/000001-4.jpg,9eabc236b74d3ccc9d0f752e9dc4dbd9
+treino/nao_covid/p399_0596.png,treino,nao_covid,399,Pneumonia/Viral/Herpes ,AP,F,62.0,9.0,,covid-chestxray-dataset/images/000002-3.jpg,45e3b16d3da325bfd5e22f02555b0782
+treino/nao_covid/p399_0597.png,treino,nao_covid,399,Pneumonia/Viral/Herpes ,AP,F,62.0,16.0,,covid-chestxray-dataset/images/000003-3.jpg,39c3ae4303d382eac46bcb15b2e7cf0f
+treino/nao_covid/p402_0598.png,treino,nao_covid,402,No Finding,AP,M,28.0,0.0,,covid-chestxray-dataset/images/000001-6.jpg,4a41ae6361dea1faeb18de6b1ff1dca0
+treino/nao_covid/p402_0599.png,treino,nao_covid,402,Pneumonia,AP Supine,M,28.0,3.0,,covid-chestxray-dataset/images/000002-4.jpg,d31c776b24b4672521b9a847f9316f37
+teste/nao_covid/p403_0600.png,teste,nao_covid,403,Pneumonia,PA,F,67.0,0.0,,covid-chestxray-dataset/images/000001-7.jpg,ec38686bdd656e9416e4497f5609e7b7
+teste/nao_covid/p403_0601.png,teste,nao_covid,403,Pneumonia,AP,F,67.0,,,covid-chestxray-dataset/images/000003-4.jpg,218f72bfe7449a9de00b4b48d456536d
+treino/nao_covid/p404_0602.png,treino,nao_covid,404,Pneumonia/Fungal/Pneumocystis,PA,M,34.0,-30.0,,covid-chestxray-dataset/images/000001-8.jpg,a73fb506b0385960b8f842ef541cfda1
+treino/nao_covid/p404_0603.png,treino,nao_covid,404,Pneumonia/Fungal/Pneumocystis,PA,M,34.0,0.0,,covid-chestxray-dataset/images/000002-5.jpg,7b760940c1a491e2e8f4c4403adb1c52
+treino/nao_covid/p405_0604.png,treino,nao_covid,405,Pneumonia,PA,M,74.0,0.0,,covid-chestxray-dataset/images/000001-9.jpg,5c43c0d0a4b071590c636a96cdf9e6a4
+treino/nao_covid/p406_0605.png,treino,nao_covid,406,Pneumonia/Fungal/Pneumocystis,PA,M,30.0,,,covid-chestxray-dataset/images/000001-10.jpg,6c50a5f0daa16c5cb750b4cc0a181c76
+teste/nao_covid/p407_0606.png,teste,nao_covid,407,Pneumonia,AP,M,69.0,365.0,,covid-chestxray-dataset/images/000001-11.jpg,826457e2be94e54c5220d1adeff461ff
+treino/nao_covid/p408_0607.png,treino,nao_covid,408,Pneumonia,PA,F,53.0,60.0,,covid-chestxray-dataset/images/000001-13.jpg,8a3f2187618de80269d6dda434f0d672
+treino/nao_covid/p409_0608.png,treino,nao_covid,409,Pneumonia/Bacterial/Streptococcus,PA,F,35.0,3.0,,covid-chestxray-dataset/images/000004.png,ac3f506398bc16afd5f9b8177a7951db
+treino/nao_covid/p410_0609.png,treino,nao_covid,410,Pneumonia/Lipoid,AP,M,30.0,,,covid-chestxray-dataset/images/000001.png,0bc415ec24c2ab3a95d74069a3504c38
+treino/nao_covid/p410_0610.png,treino,nao_covid,410,Pneumonia/Lipoid,AP,M,30.0,,,covid-chestxray-dataset/images/000007.png,2b400d55af942983a08a34790b41fbc3
+teste/nao_covid/p411_0611.png,teste,nao_covid,411,Pneumonia/Fungal/Aspergillosis,PA,M,27.0,,,covid-chestxray-dataset/images/16497_1_1.png,f3f0c83e55ad3295d3deffebea217c9a
+treino/nao_covid/p412_0612.png,treino,nao_covid,412,Pneumonia,AP Supine,F,60.0,0.0,,covid-chestxray-dataset/images/000001-14.jpg,f4430073f0bb427aaac908de7188e055
+treino/nao_covid/p412_0613.png,treino,nao_covid,412,Pneumonia,AP Supine,F,60.0,14.0,,covid-chestxray-dataset/images/000002-6.jpg,3f9048074b95bb835caf27bfd5ebd36a
+val/nao_covid/p413_0614.png,val,nao_covid,413,Pneumonia,PA,F,54.0,0.0,,covid-chestxray-dataset/images/000001-15.jpg,baf71f9df275763e8027adafcc255e79
+val/nao_covid/p413_0615.png,val,nao_covid,413,Pneumonia,AP,F,54.0,,,covid-chestxray-dataset/images/000002-7.jpg,44d77699731ee53deb6f8d39f095e6fc
+val/nao_covid/p413_0616.png,val,nao_covid,413,Pneumonia,AP,F,54.0,,,covid-chestxray-dataset/images/000003-5.jpg,2043cf5dfd48b11ef8a4c22cd4593e55
+treino/nao_covid/p415_0617.png,treino,nao_covid,415,Pneumonia/Aspiration,AP,M,74.0,,,covid-chestxray-dataset/images/untitled.001_0.jpeg,eaf51c069c896cb51f5b76c47ecd8b14
+treino/nao_covid/p416_0618.png,treino,nao_covid,416,Pneumonia/Fungal/Pneumocystis,PA,M,30.0,,,covid-chestxray-dataset/images/000001-1.png,fedbd4e959373f567ace91b0e3bb35fc
+treino/nao_covid/p416_0619.png,treino,nao_covid,416,Pneumonia/Fungal/Pneumocystis,PA,M,30.0,,,covid-chestxray-dataset/images/000003-6.jpg,80a567e5b5dcc2889a36334f5045ca09
+val/nao_covid/p417_0620.png,val,nao_covid,417,Tuberculosis,PA,M,45.0,,,covid-chestxray-dataset/images/000001-4.png,b25efeb3d2f4b34a1914e844375982f3
+val/nao_covid/p418_0621.png,val,nao_covid,418,Tuberculosis,PA,M,20.0,,,covid-chestxray-dataset/images/000001-18.jpg,0b2bf9d2894822568fdb3da9a33b4b48
+teste/nao_covid/p419_0622.png,teste,nao_covid,419,Tuberculosis,PA,M,28.0,7.0,,covid-chestxray-dataset/images/000010.jpg,155d5b9522b1ab4419e90fafd46edb38
+treino/nao_covid/p420_0623.png,treino,nao_covid,420,Pneumonia/Bacterial/Nocardia,PA,M,45.0,0.0,,covid-chestxray-dataset/images/000001-20.jpg,7a6059efe0bd8ff4cafdeba2186e5668
+treino/nao_covid/p420_0624.png,treino,nao_covid,420,Pneumonia/Bacterial/Nocardia,PA,M,45.0,21.0,,covid-chestxray-dataset/images/000005-1.jpg,da5262e81d1d7cb90fe8a3b31a2bc5d7
+treino/nao_covid/p420_0625.png,treino,nao_covid,420,Pneumonia/Bacterial/Nocardia,PA,M,45.0,60.0,,covid-chestxray-dataset/images/000007.jpg,75853a20d49fce16294dbc58d5ea7f61
+treino/nao_covid/p420_0626.png,treino,nao_covid,420,Pneumonia/Bacterial/Nocardia,PA,M,45.0,90.0,,covid-chestxray-dataset/images/000012-1.jpg,f95e82f3a04367db751de072cd611c76
+treino/nao_covid/p421_0627.png,treino,nao_covid,421,Tuberculosis,PA,M,78.0,15.0,,covid-chestxray-dataset/images/000001-5.png,6f30ab5d2991632db726c3e8629c98b5
+treino/covid/p422_0628.png,treino,covid,422,Pneumonia/Viral/COVID-19,AP,,,,Unclear,covid-chestxray-dataset/images/1-s2.0-S2387020620301959-gr3_lrg-a.png,629fee0f5d4bb42307ecf7b651ec56b9
+teste/nao_covid/p423a_0629.png,teste,nao_covid,423a,Pneumonia/Viral/MERS-CoV,AP,,,0.0,,covid-chestxray-dataset/images/MERS-CoV-1-s2.0-S0378603X1500248X-gr4e.jpg,3b9184168a5ed452e01f910d453a3808
+treino/nao_covid/p423b_0630.png,treino,nao_covid,423b,Pneumonia/Viral/MERS-CoV,PA,,,0.0,,covid-chestxray-dataset/images/1-s2.0-S0378603X1500248X-gr2a.jpg,f44aefe9c2279de72209c0abd7777d48
+treino/nao_covid/p423b_0631.png,treino,nao_covid,423b,Pneumonia/Viral/MERS-CoV,PA,,,3.0,,covid-chestxray-dataset/images/1-s2.0-S0378603X1500248X-gr2b.jpg,5f45c58f8d02501c55f0d8577c6e3a0b
+treino/nao_covid/p423b_0632.png,treino,nao_covid,423b,Pneumonia/Viral/MERS-CoV,AP,,,11.0,,covid-chestxray-dataset/images/1-s2.0-S0378603X1500248X-gr2c.jpg,3817d661469ed1f8806724995003667a
+treino/nao_covid/p423b_0633.png,treino,nao_covid,423b,Pneumonia/Viral/MERS-CoV,AP Supine,,,18.0,,covid-chestxray-dataset/images/1-s2.0-S0378603X1500248X-gr2d.jpg,26318909c392d3a0ec3f1043994f1f9d
+treino/nao_covid/p425c_0634.png,treino,nao_covid,425c,Pneumonia/Viral/MERS-CoV,PA,,,0.0,,covid-chestxray-dataset/images/1-s2.0-S0378603X1500248X-gr3a.jpg,4dc600a6c255f6c58685516a2cc4daeb
+treino/nao_covid/p425c_0635.png,treino,nao_covid,425c,Pneumonia/Viral/MERS-CoV,PA,,,2.0,,covid-chestxray-dataset/images/1-s2.0-S0378603X1500248X-gr3b.jpg,dc51984ce45c4512917684a6eb0b1334
+treino/nao_covid/p425c_0636.png,treino,nao_covid,425c,Pneumonia/Viral/MERS-CoV,AP Supine,,,8.0,,covid-chestxray-dataset/images/1-s2.0-S0378603X1500248X-gr3d.jpg,911213cb371de24f35f52c7926ec0d44
+teste/nao_covid/p425d_0637.png,teste,nao_covid,425d,Pneumonia/Viral/MERS-CoV,AP,,,0.0,,covid-chestxray-dataset/images/1-s2.0-S0378603X1500248X-gr4a.jpg,a5ce02f8278381dfff6626f11d061d7c
+teste/nao_covid/p425d_0638.png,teste,nao_covid,425d,Pneumonia/Viral/MERS-CoV,AP,,,3.0,,covid-chestxray-dataset/images/1-s2.0-S0378603X1500248X-gr4c.jpg,0e0ab2f5e8cb68eef36aee63bf2a0909
+treino/covid/p426a_0639.png,treino,covid,426a,Pneumonia/Viral/COVID-19,AP Supine,F,66.0,39.0,Y,covid-chestxray-dataset/images/ansu-publish-ahead-of-print-10.1097.sla.0000000000003955-g001-a.png,d054bc481b4f7fb745685b74f135101c
+treino/covid/p426a_0640.png,treino,covid,426a,Pneumonia/Viral/COVID-19,AP Supine,F,66.0,,Y,covid-chestxray-dataset/images/ansu-publish-ahead-of-print-10.1097.sla.0000000000003955-g001-c.png,8eafe7f322476229e8f02542fe42a8cd
+treino/covid/p426b_0641.png,treino,covid,426b,Pneumonia/Viral/COVID-19,AP Supine,M,70.0,33.0,Y,covid-chestxray-dataset/images/ansu-publish-ahead-of-print-10.1097.sla.0000000000003955-g001-d.png,c079e8f19f506cec69024ce390882066
+treino/covid/p426b_0642.png,treino,covid,426b,Pneumonia/Viral/COVID-19,AP Supine,M,70.0,,Y,covid-chestxray-dataset/images/ansu-publish-ahead-of-print-10.1097.sla.0000000000003955-g001-f.png,f8222c304a9c276f841534598a6526b8
+treino/covid/p427a_0643.png,treino,covid,427a,Pneumonia/Viral/COVID-19,AP,M,77.0,,Y,covid-chestxray-dataset/images/aqaa062i0002-a.png,8dd2643361c9ba0eec8e387c16feaf41
+val/covid/p427b_0644.png,val,covid,427b,Pneumonia/Viral/COVID-19,AP,M,42.0,,Y,covid-chestxray-dataset/images/aqaa062i0002-b.png,a3ab179c4738deef60467cf8fd24b7cd
+treino/covid/p445_0645.png,treino,covid,445,Pneumonia/Viral/COVID-19,AP,F,50.0,,Unclear,covid-chestxray-dataset/images/be835db3a56b5f76d607061dbb82a5_jumbo.jpeg,21ce7b0e83ade58b13eb11f04907d7ae
+val/covid/p446_0646.png,val,covid,446,Pneumonia/Viral/COVID-19,AP,M,65.0,,Y,covid-chestxray-dataset/images/3c48faa5dc2f1540fda696bae045ba_jumbo.jpeg,d0a1d2ce423aaecae580aab2c937080a
+val/covid/p446_0647.png,val,covid,446,Pneumonia/Viral/COVID-19,AP,M,65.0,,Y,covid-chestxray-dataset/images/447d65b38231a1031586b304bc5837_jumbo.jpeg,6d1bc5d4becd830ad718be9e9097562b
+val/covid/p446_0648.png,val,covid,446,Pneumonia/Viral/COVID-19,AP,M,65.0,,Y,covid-chestxray-dataset/images/81af553601a1bc1fdf81c99436a50b_jumbo.jpeg,ddc496e4325a5bdd564705090bc40508
+val/covid/p446_0649.png,val,covid,446,Pneumonia/Viral/COVID-19,AP,M,65.0,,Y,covid-chestxray-dataset/images/f46a9bfc7222e61e099a25ab9267da_jumbo.jpeg,50cf9e11adf23fae24e8c986544a4324
+teste/covid/p447_0650.png,teste,covid,447,Pneumonia/Viral/COVID-19,AP,M,70.0,,Unclear,covid-chestxray-dataset/images/882fd7ec99b523aead995d78f3129f_jumbo.jpeg,74374f8aa7aa9ff680a82c687e3fd049
+teste/covid/p447_0651.png,teste,covid,447,Pneumonia/Viral/COVID-19,AP,M,70.0,,Unclear,covid-chestxray-dataset/images/4cb2f877226f5e02b3064e1e52075f_jumbo.jpeg,6c0bd4d7b5508c63055ccbe25fcdaa40
+teste/covid/p447_0652.png,teste,covid,447,Pneumonia/Viral/COVID-19,AP,M,70.0,,Unclear,covid-chestxray-dataset/images/556e19b9d38e2199dfa8722ddff25f_jumbo.jpeg,f82499646a86cea3cb158fcfd542f4cd
+treino/covid/p448_0653.png,treino,covid,448,Pneumonia/Viral/COVID-19,AP,M,,3.0,Y,covid-chestxray-dataset/images/8781ac6b9589f3646d2bbfff8f9015_jumbo.jpeg,abe42ff69c7e2c0845d05dae42694ae6
+treino/nao_covid/p449_0654.png,treino,nao_covid,449,Tuberculosis,PA,M,,,,covid-chestxray-dataset/images/7185bd4a8cc3280902117d034c7653_jumbo.jpg,42f0993b7a01b0a6609759a05ae1f32a
+treino/nao_covid/p450_0655.png,treino,nao_covid,450,Pneumonia/Bacterial/Klebsiella,AP,F,62.0,,,covid-chestxray-dataset/images/4c8dee3d9fe81567b98ed1b0b2b4c6_jumbo.JPG,1009e5d289e8260f9c60c485776d9327
+val/nao_covid/p451_0656.png,val,nao_covid,451,Pneumonia,PA,M,18.0,14.0,,covid-chestxray-dataset/images/75fb7cd80d5ca4074c474f93471ad4_jumbo.jpeg,61bcece6fe22894bf02453a349dcee63
+val/nao_covid/p451_0657.png,val,nao_covid,451,Pneumonia,PA,M,18.0,16.0,,covid-chestxray-dataset/images/01ec02c48ce0120d57456b2ee2d02f_jumbo.jpeg,6706e9db8f3ee30180ccb3f7911a761c
+treino/nao_covid/p452_0658.png,treino,nao_covid,452,Tuberculosis,PA,F,40.0,,,covid-chestxray-dataset/images/d815245ec98b5f0efc73b89daef72c_jumbo.jpg,e843456ed06f68a53213d2d246d0846c
+treino/nao_covid/p453_0659.png,treino,nao_covid,453,Tuberculosis,AP,M,70.0,,,covid-chestxray-dataset/images/616f829f195d0cd856616586c7c35e_jumbo.jpeg,bd99aa9022517cb70324a4ecea655c8a
+treino/nao_covid/p454_0660.png,treino,nao_covid,454,Pneumonia,AP,F,78.0,,,covid-chestxray-dataset/images/71b364138ea4986831b3778081cd2e_jumbo.jpeg,553ea1549ac181cee67a91fb057f4366
+treino/nao_covid/p455_0661.png,treino,nao_covid,455,Pneumonia/Bacterial/Mycoplasma,AP Erect,M,30.0,,,covid-chestxray-dataset/images/180e8fe6c27840acf913013a23328a_jumbo.jpeg,4c8bd918e93cc1b4ee91a19aa5fb2b2d
+teste/nao_covid/p456_0662.png,teste,nao_covid,456,Tuberculosis,PA,M,58.0,,,covid-chestxray-dataset/images/ffad3e6c27fe36031249c81647800f_jumbo.jpeg,4b55b9e5949947b1ed7a4274dfd7c6fe
+val/nao_covid/p457_0663.png,val,nao_covid,457,Tuberculosis,PA,F,25.0,,,covid-chestxray-dataset/images/b2f42e0cdfcbe32f189eb467b05e24_jumbo.jpg,85417fe518cf8e83d9d0960b72d58d85
+treino/covid/p459_0664.png,treino,covid,459,Pneumonia/Viral/COVID-19,AP Supine,,70.0,,Y,covid-chestxray-dataset/images/078d2e0b3e4fec1d603efb0e818c31_jumbo.jpeg,fd150a694e4ccc76a2de4383e326a505
+treino/nao_covid/p460_0665.png,treino,nao_covid,460,Pneumonia,PA,M,90.0,,,covid-chestxray-dataset/images/8f46c8ad3d40a93b4a313f15092e1d_jumbo.jpeg,b23eedb65de549643dc0cb8286468891
+treino/nao_covid/p461_0666.png,treino,nao_covid,461,Pneumonia/Bacterial/Staphylococcus/MRSA,PA,M,30.0,,,covid-chestxray-dataset/images/bc370d0566b31259c2d9544748eb21_jumbo.jpeg,c06f65681cc9c297ff3ce8a6ee2a0e4b
+treino/nao_covid/p462_0667.png,treino,nao_covid,462,Pneumonia/Bacterial/Streptococcus,PA,F,40.0,,,covid-chestxray-dataset/images/3e9d9c9b02b9bcd81c851134667e76_jumbo.jpg,f8138d96aa050df18022f97ad5f4e642
+treino/nao_covid/p462_0668.png,treino,nao_covid,462,Pneumonia/Bacterial/Streptococcus,PA,F,40.0,7.0,,covid-chestxray-dataset/images/2fc8a7c61c76f13ee7f9306b44e792_jumbo.jpg,d742df8b21a37fb2042d439c5ef722ff
+treino/nao_covid/p462_0669.png,treino,nao_covid,462,Pneumonia/Bacterial/Streptococcus,PA,F,40.0,35.0,,covid-chestxray-dataset/images/92d755fba55c3305419b5cac83fbf5_jumbo.jpg,efa9335fbed24159d86d7226f0dede56
+treino/nao_covid/p462_0670.png,treino,nao_covid,462,Pneumonia/Bacterial/Streptococcus,AP,F,40.0,,,covid-chestxray-dataset/images/6ffc98957c18d4e3f2da8da48105e3_jumbo.jpg,6e3ee7c690f2605fd5267342e8f1cbfa
+val/nao_covid/p463_0671.png,val,nao_covid,463,Pneumonia/Bacterial/Klebsiella,AP,M,60.0,,,covid-chestxray-dataset/images/dc025523f07c043550a2c9de68ae50_jumbo.jpeg,dfc33f24862eb9a5408352437582d21a
+treino/nao_covid/p464_0672.png,treino,nao_covid,464,Pneumonia/Viral/Influenza,AP,F,70.0,,,covid-chestxray-dataset/images/8b7aeaa2063bf9a12ed6b79c173f4e_jumbo.jpeg,1042868344ef2ecfa71fbfad549668e6
+treino/covid/p465_0673.png,treino,covid,465,Pneumonia/Viral/COVID-19,AP,M,45.0,,Y,covid-chestxray-dataset/images/c94ef38ddb2d94aa11828716777139_jumbo.jpeg,bd3d97fafb777099f3f4b0ea00fa31f7
+treino/nao_covid/p466_0674.png,treino,nao_covid,466,Pneumonia,PA,F,70.0,,,covid-chestxray-dataset/images/1538fbfe9d0872739b00f5a51e4fdc_jumbo.jpeg,5dc17e4cd3fba7c269710d1426ccab23
+treino/nao_covid/p467_0675.png,treino,nao_covid,467,Pneumonia,PA,M,60.0,,,covid-chestxray-dataset/images/7a7044c64a87936f09fee9a7f5c5fa_jumbo.jpeg,5366e1d2700343269af9845c00439d29
+teste/nao_covid/p468_0676.png,teste,nao_covid,468,Pneumonia,PA,F,50.0,,,covid-chestxray-dataset/images/4e74cbafeab0bfd317a93e1aace6cf_jumbo.jpg,a340f6362a3e325deb8f8e94b9e1e201
+treino/nao_covid/p469_0677.png,treino,nao_covid,469,Pneumonia,PA,F,25.0,,,covid-chestxray-dataset/images/2264f643b18b1010ec10a850f17550_jumbo.jpeg,b5decdb2234301fe9dbaa5bd4997f56a
+treino/nao_covid/p470_0678.png,treino,nao_covid,470,Pneumonia,PA,M,55.0,,,covid-chestxray-dataset/images/55f5189d2c23688ac8dc1d58eb65cf_jumbo.jpg,912367f6c4b77f219e14ceed1bc727eb
+treino/covid/p471_0679.png,treino,covid,471,Pneumonia/Viral/COVID-19,AP,M,20.0,0.0,Y,covid-chestxray-dataset/images/16953_1_1.jpg,31d622ee44af01533da571dc72255f2a
+treino/covid/p471_0680.png,treino,covid,471,Pneumonia/Viral/COVID-19,PA,M,20.0,30.0,Y,covid-chestxray-dataset/images/16953_3_1.jpg,951cf7effad8d1d1a2c4dbe0ee65439d
+treino/covid/p471_0681.png,treino,covid,471,Pneumonia/Viral/COVID-19,PA,M,20.0,51.0,Y,covid-chestxray-dataset/images/16953_4_1.jpg,e41e7780459b1163bcd1a399d37cee95
+treino/covid/p471_0682.png,treino,covid,471,Pneumonia/Viral/COVID-19,PA,M,20.0,72.0,Y,covid-chestxray-dataset/images/16953_5_1.jpg,e4933ff31d2790f5706e97d47a5d29b6
+treino/covid/p472_0683.png,treino,covid,472,Pneumonia/Viral/COVID-19,AP,M,47.0,7.0,Y,covid-chestxray-dataset/images/16892_2_1.png,ed5f53bd8633c274885c8a6106070c3f
+treino/covid/p473_0684.png,treino,covid,473,Pneumonia/Viral/COVID-19,AP,M,71.0,7.0,Y,covid-chestxray-dataset/images/16883_1_1.png,afca0484001f831b1d419289a9809484
+val/covid/p474_0685.png,val,covid,474,Pneumonia/Viral/COVID-19,PA,M,55.0,,Unclear,covid-chestxray-dataset/images/2edb88df42cab5e5fbc18b3965e0bd_jumbo.jpeg,8bc4823b0e35dd68553dc5fee64eb639
+treino/covid/p475_0686.png,treino,covid,475,Pneumonia/Viral/COVID-19,AP,M,50.0,0.0,Y,covid-chestxray-dataset/images/16858_1_1.png,2d8062f02ea186fee87a08a8ba1589ad
+treino/covid/p475_0687.png,treino,covid,475,Pneumonia/Viral/COVID-19,AP,M,50.0,2.0,Y,covid-chestxray-dataset/images/16858_3_1.png,34ffce64464d8ebf84f59619387e0129
+treino/covid/p476_0688.png,treino,covid,476,Pneumonia/Viral/COVID-19,PA,M,25.0,3.0,Y,covid-chestxray-dataset/images/16865_1_1.jpg,d6e96ea3e78ea14adacefabea2bda372
+teste/nao_covid/p477_0689.png,teste,nao_covid,477,Pneumonia/Bacterial/Legionella,AP,F,60.0,7.0,,covid-chestxray-dataset/images/bdc40f9ad2395d88c92479089f5d1b_jumbo-10.jpeg,7874cdd9d3b4cccf4f95a3dafd5f45ed
+teste/nao_covid/p477_0690.png,teste,nao_covid,477,Pneumonia/Bacterial/Legionella,AP,F,60.0,,,covid-chestxray-dataset/images/15d081345df9ca620ebe5e76023775_jumbo-10.jpeg,1de07f363c1942833933cf9103bd3907
+val/nao_covid/p478_0691.png,val,nao_covid,478,No Finding,AP,F,75.0,,,covid-chestxray-dataset/images/02b973e10caa192fd4e6825ad4aeaf_jumbo-10.jpeg,bfc8559fec7adc5f8573d1a8ab0f0f4e
+val/nao_covid/p478_0692.png,val,nao_covid,478,Pneumonia,AP Supine,F,75.0,,,covid-chestxray-dataset/images/d2c8a74b37d8d1581ea2a8fe865ef3_jumbo-10.jpeg,be4eaa2c3fcccc3e8f23b8425410a4e4
+treino/nao_covid/p479_0693.png,treino,nao_covid,479,Pneumonia,AP,F,40.0,0.0,,covid-chestxray-dataset/images/072ecaf8c60a81980abb57150a8016_jumbo-9.jpeg,2a83fdd19fddb1394b764ca78a8e71bb
+treino/nao_covid/p479_0694.png,treino,nao_covid,479,Pneumonia,AP,F,40.0,70.0,,covid-chestxray-dataset/images/ff33c406392b968d483174c97eb857_jumbo-9.jpeg,2dd5901ef713a20080295848ba8b0d42
+teste/nao_covid/p480_0695.png,teste,nao_covid,480,Pneumonia,PA,M,26.0,,,covid-chestxray-dataset/images/000001-266.jpg,dd805b8022da8a68575192d02d3f19bf
+treino/nao_covid/p481_0696.png,treino,nao_covid,481,Pneumonia,AP,M,50.0,,,covid-chestxray-dataset/images/000001-272.jpg,225c9b8ad0fa02d88536bedee1c9fbdc
