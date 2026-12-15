@@ -9,9 +9,11 @@ abstract: >-
   com remoção de duplicatas e quase-duplicatas, validação cruzada, calibração por
   temperatura e avaliação por fonte.
 authors:
-  - given-names: Luiz
-    family-names: Passos
+  - given-names: Luiz Sérgio
+    family-names: Passos da Silva
     alias: luiizsps
+  - given-names: Ricardo
+    family-names: Teixeira dos Santos
 version: "1.0"
 date-released: "2026-12-15"
 repository-code: "https://github.com/luiizsps/covid_19_classifier"
