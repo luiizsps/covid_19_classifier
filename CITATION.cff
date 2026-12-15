@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Se você usar este software, por favor cite-o conforme os metadados abaixo."
+type: software
+title: "Classificação de COVID-19 em radiografias de tórax com transfer learning e avaliação entre fontes"
+abstract: >-
+  Notebook que classifica radiografias de tórax em COVID e não-COVID com três redes
+  convolucionais pré-treinadas e congeladas (MobileNetV2, ResNet18 e InceptionV3).
+  A divisão é feita entre fontes, de modo que o teste usa apenas fontes inéditas,
+  com remoção de duplicatas e quase-duplicatas, validação cruzada, calibração por
+  temperatura e avaliação por fonte.
+authors:
+  - given-names: Luiz
+    family-names: Passos
+    alias: luiizsps
+version: "1.0"
+date-released: "2026-12-15"
+repository-code: "https://github.com/luiizsps/covid_19_classifier"
+keywords:
+  - COVID-19
+  - chest X-ray
+  - transfer learning
+  - deep learning
+  - computer vision
+  - PyTorch
